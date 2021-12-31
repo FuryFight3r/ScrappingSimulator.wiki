@@ -12,6 +12,10 @@ If the Bug Report is 'Closed' this means it has been fixed, implemented and patc
 
 It is also a good idea to check the Console in-game (by pressing 'F5') for any errors WHEN something breaks, if you Save/Exit the game this error will be deleted and may not show up again after loading your game and with the current way that Scrapping Simulator saves data it is highly likely that the bugged item will be saved in it's bugged state and may not produce the initial error again thus making it harder to Find and Fix the initial issue.
 
+If you missed the initial Error Log, you will need to provide your Player.log and Player-prev.log files which we may be able to locate the intial error within those files.
+
+To access Scrapping Simulator Files (Saves and Logs) you will need to Press [Windows Key + R] type %appdata% and press [Enter]/Ok, You will now most likely be in a 'Roaming' Folder, go back a folder to AppData, then access the LocalLow folder and Locate the 'DefectGaming' Folder inside that will be a Scrapping Simulator Folder and Inside that Will be your Save File and Player Logs, the File 'Scrapping_Simulator_Data.es3' is your Save File, the other (Player.log & Player-prev.log) files are the log files.
+ 
 ## Posting your Bug Report
 
 It is always a good idea to provide as much information as possible when creating a bug report.

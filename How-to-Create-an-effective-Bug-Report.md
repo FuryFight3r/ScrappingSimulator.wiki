@@ -4,9 +4,11 @@ The first thing to look into before posting your bug report is to check if someo
 
 You can check if the bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG).
 
-If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information to the already existing Bug Report to further help us fix the issue.
+If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information (if it differs or helps fix the issue) as a comment to the already existing Bug Report to further help us fix the issue.
 
-If the Bug Report is 'Closed' this means it has been fixed and will be patched in the next update or already has been implemented and patched.
+If the Bug Report is labelled as 'WIP' this is something that is currently being worked on.
+
+If the Bug Report is 'Closed' this means it has been fixed, implemented and patched.
 
 It is also a good idea to check the Console in-game (by pressing 'F5') for any errors WHEN something breaks, if you Save/Exit the game this error will be deleted and may not show up again after loading your game and with the current way that Scrapping Simulator saves data it is highly likely that the bugged item will be saved in it's bugged state and may not produce the initial error again thus making it harder to Find and Fix the initial issue.
 

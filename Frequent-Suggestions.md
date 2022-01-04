@@ -7,6 +7,9 @@
 * If you check the 'Early Access' section on the [Steam Store Page](https://store.steampowered.com/app/1496640/Scrapping_Simulator/) and the recently added [Road Map for 2022](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Scrapping-Simulator-Road-Map-2022) you will find that the plans are to add a lot more items to the game. Items will be coming to the game incrementally for now, so bugs and other errors can be kept on top of, while also focusing on more important things like content, overhauls, patches etc, though there are certainly plans for a new item to pop up every now and then.
 Keep an eye out on our [Discord](https://discord.com/invite/Rw5qxNqfBT) for any polls that may be released in regards to what the next eWaste object added should be and many other things.
 
+> Add a Queueing System while Scrapping objects.
+* I am currently working on implementing this feature, it will also tie in with the Perk system.
+
 > Add Cables/Wires to eWaste Items.
 * There are plans to add Copper Wires to Scrapping Simulator, the issue I am facing is how to make it performant (doesn't cause FPS Issues) and a way to implement it separately from the normal 'Raw Copper Material' so it can be separated from its Plastic Coating to retrieve the Raw Copper within.
 

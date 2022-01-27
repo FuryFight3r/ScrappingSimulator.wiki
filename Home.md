@@ -1,6 +1,7 @@
+<p align="center">
 ![DefectGaming](https://i.imgur.com/Sp4qz2X.png)
 ![Scrapping Simulator](https://i.imgur.com/6zjckQl.png)
-
+</p>
 Welcome to Scrapping Simulators wiki
 
 Here you will find a wide range of things regarding Scrapping Simulator.

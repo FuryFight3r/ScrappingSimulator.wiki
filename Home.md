@@ -1,4 +1,4 @@
-<p align="center">
+<p align="centre">
 ![DefectGaming](https://i.imgur.com/Sp4qz2X.png)
 ![Scrapping Simulator](https://i.imgur.com/6zjckQl.png)
 </p>

@@ -43,7 +43,7 @@ There is still some Changes that need to be done with the Saving/Loading System 
 
 ## Open World Map + Vehicles
 
-The Open World Map and Drivable Vehicles: This will be one of the most monumental tasks that I've faced and it will certainly be a challenge to get it right, but the aim is to have roughly a 3x3km Small Island Map, this way there will be no Map Boundaries/ Cut off roads etc, besides the ocean itself.
+The Open World Map and Drivable Vehicles: This will be one of the most monumental tasks that I will face in Scrapping Simulator Development and it will certainly be a challenge to get it right, but the aim is to have roughly a 3x3km Small Island Map, this way there will be no Map Boundaries/ Cut off roads etc, Invisible walls, etc, besides the ocean itself.
 
 The Island itself I am hoping to achieve: 
 * A Small Town towards the centre of the Island where you Live and Start your E-Waste Scrapping Journey and will Contain a few houses for Minor Household E-Waste, a Convenience Store to purchase Foods etc.

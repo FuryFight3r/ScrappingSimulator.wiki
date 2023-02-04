@@ -25,14 +25,6 @@ Also Fishing I think would work well as both a Food/Energy Source or a way to ma
 
 The Waste Management Facility will be used to Sell your Collected Plastic Bottles/Alum Cans for 10c each as well as safely disposing of your Waste Material which can also yield you some Raw Materials that you may have thrown in with your Waste Materials.
 
-## The Day & Night Cycle
-
-Added in [v0.31 Major Update](https://store.steampowered.com/news/app/1496640/view/3419948145834477881) - Nov 6th 2022
-
-## Levelling/XP and Perk System
-
-Added in [v0.30.5 Update](https://store.steampowered.com/news/app/1496640/view/3395170090042395241) - Aug 6th 2022
-
 ## The Banking and ATM System
 
 The Banking and ATM System will change the way a few things work in the game, things like paying bills which will use your Bank Account Currency no longer Wallet Cash, receiving money from the Scrap Yard will yield you a Check which will need to be Cashed-In at the Bank during operating hours and ATMs will be spread out across the map for ease of Withdrawing cash from your account at anytime, however to Deposit money into your account you must visit the bank during operating hours.

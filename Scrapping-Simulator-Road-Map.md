@@ -14,7 +14,7 @@ Completely rework the Chemical Refining Station - Being more interactive where y
 
 ## Furnace Rework
 
-Completely rework the Furnace Mechanics - Possibly adding a 2kg Crucible to make 2 Ingots in 1 go and reworking the mechanics to be a bit more intuitive.
+Completely rework the Furnace Mechanics - Possibly adding a 2kg Crucible to make 2 Ingots in 1 go and reworking the mechanics to be a bit more intuitive also reworking the Ingot Cooling method.
 
 ## Mini-Games
 

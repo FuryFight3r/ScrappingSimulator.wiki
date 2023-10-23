@@ -5,7 +5,7 @@
   <h3> Welcome to Scrapping Simulators wiki </h3>
 
 Here you will find a wide range of things regarding Scrapping Simulator.
-* [The 2023 Road Map](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Scrapping-Simulator-Road-Map-2023)
+* [Road Map](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Scrapping-Simulator-Road-Map)
 * [How to find Save File and Player Logs](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Where-to-find-Scrapping-Simulator-Save-File-and-Error-Logs)
 * [Frequent Suggestions](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Frequent-Suggestions)
 * [How to Create an effective Bug Report](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report) 

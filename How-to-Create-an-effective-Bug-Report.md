@@ -24,14 +24,14 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue feel
 > This is to help reduce clutter and the 'Fix my issue... BYEEE' attitude on the Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which keeps development moving forward rather than being stuck on a mysterious bug for an unknown amount of time.
 >
 > If affected by Report Closure don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to your life.
-
+---
 > [!TIP]
 > If your bug report pertains to an object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 
-> 
+> [!TIP]
 > Additionally, for any other unusual occurrences, consider accessing the Commands panel (accessible via [F1] or Tilde [~/`]), which offers solutions for some known bugs.
-> 
+> [!TIP]
 > If you believe you've discovered the reproduction steps to a Bug on the Commands Panel or to any bug for that matter, please share this to hopefully solve the Root Cause of the Bug, rather than relying on a Command Band-Aid to temporarily fix the issue.
-> 
+> [!TIP]
 > Persistent issues requiring frequent command usage for resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, or player stuck instances, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
 
 It is always advised to provide as much information as possible when creating a Bug Report, it may take a few minutes longer making the report, but could shave weeks off the time it takes to fix the problem.

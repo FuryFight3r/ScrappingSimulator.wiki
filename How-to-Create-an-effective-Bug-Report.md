@@ -53,7 +53,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 > [!WARNING]
 > If affected by Report Closure, don't fret, simply Editing your Issue and including the missing information and then Re-Opening the Issue at your convenience, to bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
 > 
-> if for some reason you prefer not to provide Detailed Information and Logs or at a bare minimum the Logs you may as well just wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
+> If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but you may as well just hold off on creating a bug report and wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
 
 ## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
 

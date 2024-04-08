@@ -7,7 +7,7 @@ The first thing to look into before posting your own Bug Report is to check if s
 
 You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
 
-For Example:
+Example Search Terms:
 > 'Time Frozen'
 
 > 'PC Vanished'

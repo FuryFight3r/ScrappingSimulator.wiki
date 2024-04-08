@@ -4,7 +4,12 @@ The first thing to look into before posting your own Bug Report is to check if s
 
 You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
 
-If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information as a comment to the already existing Bug Report to further help fix the issue.
+If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue you could add your information as a comment to the already existing Bug Report to further bump the issue's priority, help fix the issue by including further info.
+Even something as simple as;
+
+> Can Confirm, having the same issue as @Such&Such
+
+If you do notice the report is missing Logs or if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also.
 
 Example:
 > I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'

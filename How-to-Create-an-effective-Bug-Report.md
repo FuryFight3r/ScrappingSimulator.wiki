@@ -1,4 +1,4 @@
-## First step
+## First step - Searching for Existing Bug Reports
 
 > [!TIP]
 > Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports if your experiencing the same Issue/Bug

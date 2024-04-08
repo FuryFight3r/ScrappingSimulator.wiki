@@ -137,9 +137,11 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 ## What is the Difference Between a 'Initial/Root/Pathway Bug' vs. an 'End/Final Result Bug'
 
 > [!IMPORTANT]
-> What is a Root/Pathway Bug? A Root or Pathway Bug is an Initial Bug or a Sequence of Events that Lead up to an End Result Bug, but not to be Confused with an End/Final Result Bug, a Root/Pathway Bug is Often the Most important Error Log/Bug to Catch before it vanishes. As patching this Root Bug permanently removes all Possible Pathways to End Result Bug(s).
+> ### What is a Root/Pathway Bug? 
+> A Root or Pathway Bug is an Initial Bug or a Sequence of Events that Lead up to an End Result Bug, but not to be Confused with an End/Final Result Bug, a Root/Pathway Bug is Often the Most important Error Log/Bug to Catch before it vanishes. As patching this Root Bug permanently removes all Possible Pathways to End Result Bug(s).
 >
-> What is an End/Final Result Bug? A End/Final Result Bug is typically referred this way due to such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, and could not have possibly came to existence otherwise, Which typically happens with Users that attempt their own remedies to their Game/Save in order to fix the initial issue.
+> ### What is an End/Final Result Bug? 
+> A End/Final Result Bug is typically referred this way due to such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, and could not have possibly came to existence otherwise, Which typically happens with Users that attempt their own remedies to their Game/Save in order to fix the initial issue.
 >
 > As a complete Dream Word Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages and complications and mass confusion.
 >
@@ -150,11 +152,11 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 >
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.
 >
-> In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.
+> Continuing the Example: ```In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.
 >
-> More than likely these new End/Final Result errors will happily to confuse both you and myself and make us believe that the error is in fact to do with the Screw Driver Object and or the Screw Driver Script with a sea of errors being produced stating the Screw Driver is broken, rather than the initial Cause, being the Screw Attached to the CD Drive, which you may or may not have already forgotten about. 
+> More than likely these new End/Final Result errors will happily to confuse both you and myself and make us believe that the error is in fact to do with the Screw Driver Object and or the Screw Driver Script with a sea of errors being produced stating the Screw Driver is broken, rather than the initial Cause, being the Screw Attached to the CD Drive, which you may or may not have already forgotten about.```
 >
-> Even with a spam of Screw Driver Related Errors in this fake scenario it had absolutely nothing to do with the Screw Driver or the Screw Driver Script itself at all, it was all the cause of the Initial Root Bug of a Specific Issue with that Very Specific Screw the decided to mangle Data within the Screw Driver Script, thus Only Throwing 1 miniscule error Initially, to then be followed by a Barrage of (in some cases) complete un-related errors, that may lead you to believe that the Screw Driver is the Problem, not the Screw Item that was the Initial Cause.```
+> Even with a spam of Screw Driver Related Errors in this fake scenario it had absolutely nothing to do with the Screw Driver or the Screw Driver Script itself at all, it was all the cause of the Initial Root Bug of a Specific Issue with that Very Specific Screw the decided to mangle Data within the Screw Driver Script, thus Only Throwing 1 miniscule error Initially, to then be followed by a Barrage of (in some cases) complete un-related errors, that may lead you to believe that the Screw Driver is the Problem, not the Screw Item that was the Initial Cause.
 
 ## Some helpful examples of Bug Reports
 

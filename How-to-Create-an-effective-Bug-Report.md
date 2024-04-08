@@ -41,6 +41,10 @@ issue; stating something about v0,36 could not be converted or something along t
 
 Otherwise if you feel your Report is unique enough to warrant its own Issue and have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
 
+## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
+
+> [!TIP]
+> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
 
 ## Describing the Command Panel - Which can fix some Known/Common Bugs
 
@@ -56,11 +60,6 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 
 > [!IMPORTANT]
 > Persistent issues requiring frequent command usage for a resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, player stuck instances and certain fixes for players returning from very early Game Saves etc, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
-
-## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
-
-> [!TIP]
-> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
 
 ## Posting your Bug Report
 

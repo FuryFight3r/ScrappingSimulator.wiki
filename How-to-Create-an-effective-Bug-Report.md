@@ -1,7 +1,7 @@
 ## First step - Searching for Existing Bug Reports
 
 > [!TIP]
-> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports if your experiencing the same Issue/Bug
+> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports by commenting on or Reacting To them if your experiencing the same Issue/Bug is a great way to grow together as a community and get users conversing about Suggestions/Bugs and potentially confirming that said Bug may not have been a Once off, or User Specific Issue.
 
 Already searched for a duplicate bug but didn't find one matching your own? Feel free to proceed to the [[Posting Your Bug Report]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#posting-your-bug-report) Section
 

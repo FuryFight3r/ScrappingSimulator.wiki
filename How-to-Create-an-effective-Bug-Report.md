@@ -72,6 +72,13 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 > 
 > This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
 
+> [!CAUTION]
+> Reports donned with the 'Pending More Info' Tag will not be looked into any further than a simple reproduction attempt on my end based of the limited information, if the issue doesn't arise on my system there is nothing further I can do without wasting precious time guessing, chasing Phantom Bugs, until either yourself or another user is able to provide some tangible evidence of the occurrence that can be used to Find, Patch and Fix the Issue at hand.
+>
+> The cause of receiving this Tag and potentially having your Report closed without a resolution is due to the Tags Obvious name. The report is Lacking Crucial Information, whether that be Log Files, Reproduction Steps and/or lack of Attempt at the description. I will generally be pretty clear and straight forward about what is missing in a report with my Responding Comment to the report.
+> 
+> Without this crucial information, Fixing bugs based off of lacking Report details often becomes akin to chasing shadows
+
 > [!WARNING]
 > If affected by Report Closure, don't fret, simply Editing your Issue and including the missing information and then Re-Opening the Issue at your convenience, to bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
 > 

@@ -20,14 +20,20 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 'Hardware Store wont Open'/'Shops wont open'/'Shops remain closed', etc
 ```
 
-If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.
+If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including Bug Solving info.
 
-### Even something as simple as; 
+### Commenting something as simple as; 
 ```Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points```
 
-Would suffice enough to confirm it's happening to more than one person and there may be some System/Region Link as to why the Bug is occurring, also explaining why it may not be happening on other systems that the game is typically tested on.
+Would suffice enough, even as effortless as signifying you would have Created an Identical Report by Signifying a 'Thumbs Up' emoji on the OPs Report to confirm it's happening to more than one person and there may be some System/Region Link or a Specific Series of Events as to why the Bug is occurring, also potentially explaining why it may or may not be happening on other systems that the game is typically tested on.
 
-If you do notice the OPs report is missing Logs or even just providing your Logs alongside the Ops or.. (wishful thinking I know) if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also, to hopefully find alternate paths to the end bug, or potentially resolving the Missing Piece of the 'Root Cause' of the Bug.
+### Should I report/flag another Users Issue Report if they are Lacking Information or Logs?  
+
+> [!CAUTION]
+> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, I feel my 'Pending More Info' & 1 Week Closure Timer should be suffice enough to get Rid of Time Wasting Reports, or giving some time for other users also experiencing the same/similar issue or even the OP if they didn't have much available time when initially creating the report to help fill in some Blacks, unless the conveyed Text/Images/Videos are Disturbing to you or Others or if they breach GitHub's TOS in some form. 
+
+> [!TIP]
+> If you do notice the OPs report is missing Logs, even just providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to the [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug.
 
 ### Example:
 ```

@@ -111,6 +111,9 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 >[!TIP]
 >So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are fine explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
 
+> [!IMPORTANT]
+> Another helpful tip/fun fact in regards to Player Logs and 'Re-Loading' your Game is that returning to the Main Menu and then Re-Loading your Save is the exact same Result as fully exiting and Relaunching the entire Game, the amazing upside to only returning to the Main Menu will maintain integrity of the Player Log Files and avoid loss of the initial Bug when attempting multiple Re-Loads, As remaining on an active singular launch continues to dump Logs to the Existing Log File, rather than Disposing of the previous Log File and starting a fresh one after each launch.
+
 ## Some helpful examples of Bug Reports
 
 > [!NOTE]

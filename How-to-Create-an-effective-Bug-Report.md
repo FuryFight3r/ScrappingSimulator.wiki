@@ -10,7 +10,7 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 Example Search Terms:
 > 'Time Frozen'/'Slow Time'/'Fast Time'
 
-> 'PC Vanished/Item Vanished'
+> 'PC Vanished'/'Item Vanished'
 
 > 'Floating Item', etc.
 

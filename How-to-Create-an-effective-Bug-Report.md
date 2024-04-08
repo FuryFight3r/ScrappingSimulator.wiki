@@ -9,7 +9,7 @@ Even something as simple as;
 
 > Can Confirm, having the same issue as @Such&Such
 
-If you do notice the report is missing Logs or if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also.
+If you do notice the report is missing Logs or.. (wishful thinking I know) if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also, to hopefully find an alternate path to the end bug, or the Missing Piece of the 'Root Cause'.
 
 Example:
 > I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'

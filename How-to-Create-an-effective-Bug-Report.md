@@ -51,10 +51,12 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue feel
 > If affected by Report Closure, don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to life.
 ---
 > [!TIP]
-> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 
+> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
 
 > [!TIP]
-> Additionally, for any other unusual occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] In-Game, which offers solutions for some known/common bugs - Some Commands may now be redundant as patches have rolled out and won't do anything unless you are affected by the entered commands linked bug in most cases.
+> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs
+> 
+> Some Commands may now be redundant as patches have rolled out in the past and won't do anything unless you are affected by the entered commands linked bug in most cases. Nothing bad should happen from entering all available commands, though keep in mind this system has functions/commands that physically modify data in your Save File and Current Active Game Data and honestly anything is possible so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix commands.
 
 > [!TIP]
 > If you believe you've discovered the reproduction steps to a Bug linked on the Commands Panel or to any bug for that matter, please share this and Create a Bug Report to hopefully solve the Root Cause of the Bug, rather than relying on a Command Band-Aid to temporarily & repeatedly fix the issue.

@@ -64,7 +64,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 
 ## Posting your Bug Report
 
-## Some issues you may encounter if you are reluctant at providing Details/Logs on a Bug
+## Closure of Report if Lacking Information
 
 > [!WARNING]
 > Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
@@ -76,7 +76,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 > 
 > If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but you may as well just hold off on creating a bug report and wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
 
-## Providing Detailed Information within your Report
+### Providing Detailed Information within your Report
 
 > [!TIP]
 > It is always advised to provide as much information as possible when creating a Bug Report, much like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for those extremes. Granted it may take a few minutes longer making a Detailed report, but keep in mind it could shave weeks off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
@@ -92,7 +92,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 > 
 > However for the sake of preserving what little and ever so slowly growing Community we've built over the years and from my own previous frustrations with games not having such a feature and losing progress constantly, I felt it would be better to incorporate this system, which over time has been tweaked and refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File on almost Every Update, unless you were to Record, Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
 
-## Explaining Player Logs and How Important they Are to a Bug Report
+### Explaining Player Logs and How Important they Are to a Bug Report
 
 > [!TIP]
 > Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened through out your current Game Launch Play Through

@@ -24,11 +24,11 @@ Would suffice enough to confirm it's happening to more than one person and there
 If you do notice the OPs report is missing Logs or even just providing your Logs alongside the Ops or.. (wishful thinking I know) if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also, to hopefully find alternate paths to the end bug, or potentially resolving the Missing Piece of the 'Root Cause' of the Bug.
 
 Example:
-`I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y', I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma - Which could mean this \Bug is only happening to 'Comma Decimal Users'?
+```I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y', I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma - Which could mean this \Bug is only happening to 'Comma Decimal Users'?
 
 Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors linked to this issue stating something about v0,36 could not be converted or something along those lines.
 
-[Player.log] + [Player-prev.log]`
+[Player.log] + [Player-prev.log]```
 
 
 Otherwise if you feel your Report is unique enough to warrant its own Issue feel free to continue on.

@@ -40,25 +40,7 @@ issue; stating something about v0,36 could not be converted or something along t
 ```
 
 Otherwise if you feel your Report is unique enough to warrant its own Issue and have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
- 
-## Posting your Bug Report
 
-## Some issues you may encounter if you are reluctant at providing Details/Logs on a Bug
-
-> [!WARNING]
-> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
-> 
-> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
-
-> [!WARNING]
-> If affected by Report Closure, don't fret, simply Editing your Issue and including the missing information and then Re-Opening the Issue at your convenience, to bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
-> 
-> If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but you may as well just hold off on creating a bug report and wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
-
-## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
-
-> [!TIP]
-> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
 
 ## Describing the Command Panel - Which can fix some Known/Common Bugs
 
@@ -74,6 +56,25 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 
 > [!IMPORTANT]
 > Persistent issues requiring frequent command usage for a resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, player stuck instances and certain fixes for players returning from very early Game Saves etc, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
+
+## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
+
+> [!TIP]
+> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
+
+## Posting your Bug Report
+
+## Some issues you may encounter if you are reluctant at providing Details/Logs on a Bug
+
+> [!WARNING]
+> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
+> 
+> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+
+> [!WARNING]
+> If affected by Report Closure, don't fret, simply Editing your Issue and including the missing information and then Re-Opening the Issue at your convenience, to bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
+> 
+> If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but you may as well just hold off on creating a bug report and wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
 
 ## Providing Detailed Information within your Report
 

@@ -17,9 +17,9 @@ Example Search Terms:
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.
 
 Even something as simple as; 
-> Can Confirm, having the same issue as @Such&Such
+> Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points
 
-Would suffice enough to confirm it's happening to more than one person and their may be some System/Regions Link as to why the Bug is Occurring.
+Would suffice enough to confirm it's happening to more than one person and there may be some System/Region Link as to why the Bug is Occurring.
 
 If you do notice the report is missing Logs or.. (wishful thinking I know) if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also, to hopefully find an alternate path to the end bug, or potentially the Missing Piece of the 'Root Cause' of the Bug.
 

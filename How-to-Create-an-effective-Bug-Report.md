@@ -7,7 +7,7 @@ Already searched for a duplicate bug but didn't find one matching your own? Feel
 
 The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
 
-You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
+You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) (with the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue.
 
 ### Example Search Terms might include:
 ```
@@ -15,7 +15,9 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 
 'PC Vanished'/'Item Vanished'
 
-'Floating Item', etc.
+'Floating Item'/'Im flying'/'Stuck in air'.
+
+'Hardware Store wont Open'/'Shops wont open'/'Shops remain closed', etc
 ```
 
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.

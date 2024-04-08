@@ -45,9 +45,10 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue feel
 > [!WARNING]
 > Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only Admins and the OP can re-open the issue.
 > 
-> This is to help reduce clutter and the 'Fix my issue... BYEEE' attitude on the Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which keeps development moving forward rather than being stuck on a mysterious bug for an unknown amount of time.
->
-> If affected by Report Closure don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to life.
+> This is to help reduce clutter and the 'Fix my issue... BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+
+> [!WARNING]
+> If affected by Report Closure, don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to life.
 ---
 > [!TIP]
 > If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 

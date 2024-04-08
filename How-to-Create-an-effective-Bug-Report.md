@@ -33,7 +33,8 @@ I too am having the same/similar to issue @Such&Such, my 'X' does then same thin
 I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma
 Which could potentially mean this Bug is only happening to 'Comma Decimal Users'?
 
-Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this issue; stating something about v0,36 could not be converted or something along those lines.
+Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this
+issue; stating something about v0,36 could not be converted or something along those lines.
 
 [Player.log] + [Player-prev.log]
 ```

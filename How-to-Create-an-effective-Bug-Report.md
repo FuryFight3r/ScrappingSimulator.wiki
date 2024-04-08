@@ -64,7 +64,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 
 ## Posting your Bug Report
 
-## Closure of Report if Lacking Information
+### Closure of Report if Lacking Information
 
 > [!WARNING]
 > Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.

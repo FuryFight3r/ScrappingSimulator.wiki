@@ -122,15 +122,38 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 >[!TIP]
 >So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are more than willing explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
 
-## Difference Between Relaunching the Game and Reloading my Save?
+## What is the Difference Between Closing & Relaunching the Game vs. Exiting to Main Menu and Reloading my Save?
 
 > [!IMPORTANT]
-> Another helpful tip/fun fact in regards to Player Logs and 'Re-Loading' your Game is that returning to the Main Menu and then Re-Loading your Save is the exact same Result as fully exiting and Relaunching the entire Game, the amazing upside to only returning to the Main Menu is that it will maintain integrity of the Player Log Files and avoid loss of the initial Bug when attempting multiple Re-Loads, As remaining on an active singular launch continues to dump Logs to the Existing Log File, rather than Disposing of it and starting a fresh one after each launch.
+> Another helpful tip/fun fact in regards to Player Logs and 'Re-Loading' your Game is that returning to the Main Menu and then Re-Loading your Save is the exact same Result as fully exiting and Relaunching the entire Game (Unless of course the Bug in question has originated from the Main Menu itself, which Is highly unlikely)
+>
+> The amazing upside and benefit to only returning to the Main Menu instead of Fully Exiting and Relaunching the Game is that it will maintain integrity of the Player Log Files in Full, including each re-load attempt and subsequent Error Logs that may have followed with the re-load attempts, which avoids loss of the initial Bug Error Log when attempting multiple Re-Loads, As remaining on an active singular launch continues to dump Error Logs into to the already Existing Log File, rather than Disposing of the file and starting a fresh one after each launch.
+>
+>Keep in mind that Exiting and NOT relaunching the game will keep Both Log Files intact as they were prior to exiting. Until your next Game Launch which will then Dispose of the Previous History of Logs (Player-prev.log) and replace that previous file with what use to be the Current (Player.log) one, and the New Current (Player.log) one will be a fresh clean slate ready for new Logs of your Current Launch.
+
+> [!TIP]
+> Only fully exit and Relaunch as an absolute last resort and only do it once, if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] will Contain the Initial Bug and its path way/reasoning for why the Bug Happened and what Initially Broke to cause the bug/error, and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an 'end result' Bug which I may be able to describe better in my example below.
+
+## What is the Difference Between a 'Root/Pathway Bug' vs. an 'End/Final Result Bug'
+
+> [!IMPORTANT]
+> What is a Root/Pathway Bug? A Root or Pathway Bug is an Initial Bug or a Sequence of Events that Lead up to an End Result Bug, but not to be Confused with an End/Final Result Bug, a Root/Pathway Bug is Often the Most important Error Log/Bug to Catch before it vanishes. As patching this Root Bug permanently destroys all access and removes the Pathway to the End Result Bug.
+>
+> What is an End/Final Result Bug? A End/Final Result Bug is typically referred this way due to that Such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, Which typically happens with Users that attempt to Save/Load their Game in order to fix the initial issue.
+>
+> As a complete Dream Word Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages and complications.
+>
+> Example of a Root Bug:
+> ```An example of a Root Bug could be that; while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input - This has entered the territory/realm deemed as a 'Root Bug', or Pathway Bug as it is the Initial bug which has likely produced it's own unique Error Log linking to something along the lines of an Error correlating to that specific Screw Object/Script Attached to the CD Drive```
+>
+> - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again.
+
+> ```This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, we will now begin to encounter Final/End Result Bugs/Errors - More than likely these errors will happily to confuse both you and myself and make you/me believe that The error is in fact to do with the Screw Driver and or the Screw Driver Script, rather what the initial Cause was, being the Screw Attached to the CD Drive, and in the Long Run had absolutely nothing to do with the Screw Driver or the Screw Driver Script, despite that a spam of more recent errors are telling you it's the Screw Driver and nothing else.```
 
 ## Some helpful examples of Bug Reports
 
 > [!NOTE]
-> Here are some helpful examples of some exaggerated Bug Reports, which may give you some ideas on how you might want to present your own Bug Report:
+> Here are some helpful examples of some Exaugurated Bug Reports, which may give you some ideas on how you might want to present your own Bug Report:
 >
 > [[Manual Bug Report Example_0]]()
 >

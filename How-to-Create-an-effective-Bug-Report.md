@@ -7,6 +7,11 @@ The first thing to look into before posting your own Bug Report is to check if s
 
 You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
 
+For Example:
+> 'Time Frozen'
+> 'PC Vanished'
+> 'Floating Item', etc.
+
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.
 
 Even something as simple as; 

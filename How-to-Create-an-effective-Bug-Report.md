@@ -7,7 +7,7 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information as a comment to the already existing Bug Report to further help us fix the issue.
 
 Example:
-> I too am having the same/similar to issue @Such&Such my 'X' does then same thing when attempting to do 'Y'
+> I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'
 
 > Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors pertaining to this issue in there.
 

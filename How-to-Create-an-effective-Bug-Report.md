@@ -9,7 +9,9 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 
 For Example:
 > 'Time Frozen'
+
 > 'PC Vanished'
+
 > 'Floating Item', etc.
 
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.

@@ -27,10 +27,13 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue feel
 ---
 > [!TIP]
 > If your bug report pertains to an object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 
+
 > [!TIP]
 > Additionally, for any other unusual occurrences, consider accessing the Commands panel (accessible via [F1] or Tilde [~/`]), which offers solutions for some known bugs.
+
 > [!TIP]
 > If you believe you've discovered the reproduction steps to a Bug on the Commands Panel or to any bug for that matter, please share this to hopefully solve the Root Cause of the Bug, rather than relying on a Command Band-Aid to temporarily fix the issue.
+
 > [!TIP]
 > Persistent issues requiring frequent command usage for resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, or player stuck instances, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
 

@@ -39,46 +39,77 @@ issue; stating something about v0,36 could not be converted or something along t
 [Player.log] + [Player-prev.log]
 ```
 
-Otherwise if you feel your Report is unique enough to warrant its own Issue feel free to continue on.
+Otherwise if you feel your Report is unique enough to warrant its own Issue and have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
  
 ## Posting your Bug Report
 
-> [!WARNING]
-> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only Admins and the OP can re-open the issue.
-> 
-> This is to help reduce clutter and the 'Fix my issue... BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+## Some issues you may encounter if you are reluctant at providing Details/Logs on a Bug
 
 > [!WARNING]
-> If affected by Report Closure, don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to life.
----
+> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
+> 
+> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+
+> [!WARNING]
+> If affected by Report Closure, don't fret, simply Editing your Issue and including the missing information and then Re-Opening the Issue at your convenience, to bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
+> 
+> if for some reason you prefer not to provide Detailed Information and Logs or at a bare minimum the Logs you may as well just wait until another player has the time to Create a Bug Report Similar to yours, feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them.
+
+## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
+
 > [!TIP]
 > If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
 
-> [!TIP]
-> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs
-> 
-> Some Commands may now be redundant as patches have rolled out in the past and won't do anything unless you are affected by the entered commands linked bug in most cases. Nothing bad should happen from entering all available commands, though keep in mind this system has functions/commands that physically modify data in your Save File and Current Active Game Data and honestly anything is possible so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix commands.
+## Describing the Command Panel - Which can fix some Known/Common Bugs
 
 > [!TIP]
-> If you believe you've discovered the reproduction steps to a Bug linked on the Commands Panel or to any bug for that matter, please share this and Create a Bug Report to hopefully solve the Root Cause of a Long Lost Mystical Phantom Bug, rather than relying on a Command Band-Aid to temporarily & repeatedly fix the issue.
+> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs, with a List of available commands for you to enter.
+> 
+> Some Commands may now be redundant as patches have rolled out in the past and won't do anything unless you are affected by the entered commands linked bug in most cases.
+> 
+> Nothing bad 'should' happen from entering all available commands, though keep in mind this system has functions/commands that physically modify and attempt to correct data in your Save File and Current Active Game Data and honestly anything is possible so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix Commands.
+
+> [!TIP]
+> If you believe you've discovered the reproduction steps to a Bug linked on the Commands Panel or to any bug for that matter, please share this and Create a Bug Report to hopefully solve the Root Cause of potentially a Long Lost Mystical Phantom Bug, rather than relying on a Command/Reload Band-Aid to temporarily & repeatedly fix the issue.
 
 > [!IMPORTANT]
-> Persistent issues requiring frequent command usage for a resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, player stuck instances, fixes for players returning from very early Game Saves etc, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
+> Persistent issues requiring frequent command usage for a resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, player stuck instances and certain fixes for players returning from very early Game Saves etc, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
+
+## Providing Detailed Information within your Report
 
 > [!TIP]
-> It is always advised to provide as much information as possible when creating a Bug Report, it may take a few minutes longer making the report, but could shave weeks off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story and to the bottom of the cause of the bug.
+> It is always advised to provide as much information as possible when creating a Bug Report, much like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for those extremes. Granted it may take a few minutes longer making a Detailed report, but keep in mind it could shave weeks off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
 >
->In Saying this; this is where ***Player Logs*** play a huge part in helping explain what has happened, and how it happened, to allow me to come up with a logical fix and patch it, not only to find and patch the root Bug that causes said issue, but also find and create a secondary patch that resolves players data affected by this issue to avoid them potentially needing to start their Save over again and losing progress.
+> When addressing bug reports and fixing Bugs providing a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug itself, then not only to find and patch the root Bug that causes said issue, but also find the broken data and create a secondary patch that resolves players data affected by this issue to avoid them potentially needing to start their Save over again and losing progress, despite the initial pathway to the end result bug being closed off with the First initial Patch.
 
 > [!NOTE]
-> There is now well over 500 lines of Code that runs within the Loading process that checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress, even players returning from as early update as ~v0.27 Update over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss/issues, which this small 60 Line segment of code has remained dormant for most it's life (3 Years) within this Fixing Method inside the Loading Process, since now most active/new users have already well and truly transitioned past this Update Number in their Save File and will never encounter this portion of code ever again in-game unless you can get your hands on an old Save File.
+> There is now well over 500 lines of Code that runs within the Loading process which checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress.
+> 
+> Even players returning from as early update as ~v0.27 Update over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss/issues, which this small ~100 Line segment of code has remained dormant for most it's life (3 Years) within this Fixing Method inside the Loading Process, since now most active/new users have already well and truly transitioned past this Update Number in their Save File and will never encounter this portion of code ever again in-game unless you can get your hands on an old Save File.
 >
-> Truthfully I didn't have to go through the hard work of creating these systems, and some indie games I've seen just avoid it all together and tell users to start over and start fresh each major update, which in turn can trick steam into thinking the game has great re-playability by constantly making players start over however; for the sake of preserving what little community we've built and from my own previous frustrations with games not doing this what seems like at first a simple feature, I felt it would be better to incorporate such a system, which over time has been refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File unless you Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
+> Truthfully I didn't have to go through all the hard work and headache of creating these systems and predicting potential issues with Long Lost Return Players, and some indie games I've seen just avoid it all together and tell users to start over and start fresh each major update, which in turn can be a great way to trick steam into thinking the game is very popular, has great re-playability and High Average Play Hours by constantly making players start over; 
+> 
+> However for the sake of preserving what little and ever so slowly growing Community we've built over the years and from my own previous frustrations with games not having such a feature and losing progress constantly, I felt it would be better to incorporate this system, which over time has been tweaked and refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File on almost Every Update, unless you were to Record, Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
+
+## Explaining Player Logs and How Important they Are to a Bug Report
+
+> [!TIP]
+> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened through out your current Game Launch Play Through
 
 > [!TIP]
 > Player Logs (Player.log) are basically a history of what Happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
 >
-> Now with that being said, if you've restarted the game a Hundred times trying to fix this problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being replaced after each launch, now all I, and likely yourself have to go off is ***only*** the end bug, or the as deemed above 'Secondary Patch/Bug'
+> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being replaced after each launch.
+
+> [!TIP]
+> Doing this and then still providing Logs with a Bug Report will leave myself, and likely yourself confused as to the initial cause of the bug as all we have now to go off is ***only*** the end bug or in other words the end result of a series of events that led to this end bug.
+>
+> Even if this 'End Result' or 'Secondary Patch/Bug' is patched it still leaves the Pathway to the bug vulnerable (Root Cause/Bug) and now may leave certain players including yourself in a death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle, munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue.
+
+>[!TIP]
+>So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are fine explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
+
+## Some helpful examples of Bug Reports
 
 > [!NOTE]
 > Here are some helpful examples of some exaggerated Bug Reports, which may give you some ideas on how you might want to present your own Bug Report:

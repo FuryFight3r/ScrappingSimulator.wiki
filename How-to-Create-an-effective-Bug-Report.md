@@ -96,32 +96,36 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 > [!NOTE]
 > There is now well over 500 lines of Code that runs within the Loading process which checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress.
 > 
-> Even players returning from as early update as ~v0.27 over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss/issues, which this small ~100 Line segment of code has remained dormant for most it's life (3 Years) within this Fixing Method inside the Loading Process, since now most active/new users have already well and truly transitioned past this Update Number in their Save File and will never encounter this portion of code ever again in-game unless you can get your hands on an old Save File.
+> Even players returning from as early update as v0.27 over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss/issues, which this small ~100 Line segment of code has likely remained dormant for most it's life (3 Years) within this Fixing Method inside the Loading Process, since now most active/new users have already well and truly transitioned past this Update Number in their Save File and will never encounter this portion of code ever again in-game unless you can get your hands on an old Save File.
 >
-> Truthfully I didn't have to go through all the hard work and headache of creating these systems and predicting potential issues with Long Lost/Return Players, and some indie games I've seen just avoid it all together and tell users to start over and start fresh each major update in some bazar cases, which in turn can be a great way to trick steam into thinking the game is very popular, has great re-playability and High Average Play Hours by constantly making players start over; 
+> Truthfully I didn't have to go through all the hard work, effort and headache of creating, tweaking and consistently further refining these systems and predicting potential issues each and every single update that Returning Users from varying Previous Versions may face upon deciding to return, or even Players that may never return for that matter, and Scrapping Simulator, Progression & Content wise I feel would have been **Far** better off without such a System; creating Safety Nets at preserving data for players that may or may not even return to the Game.
+>
+> Some indie games I've played previously and even recently seem to avoid it all together and tell users to start over and Wipe Progress on occasions, or every major update in some bazar cases, which in turn can be a great way to trick steam into thinking the game is very popular, has great re-playability and High Average Play Hours by constantly making players start over; 
 > 
-> However for the sake of preserving what little, and ever so slowly growing Community we've built over the years and from my own previous frustrations with games I've played not having such a feature and losing progress constantly or randomly, I felt it would be better to incorporate this system, which over time has been tweaked and refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File on almost Every Update, unless you were to Record, Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
+> However for the sake of preserving what little, and ever so slowly growing Community we've built over the years and from my own previous frustrations with games I've played not having such a feature and losing precious progress constantly or randomly, I felt it would be better to incorporate this system, which over time has been tweaked and refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File on almost Every Update, unless you were to Record, Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
 
 ### Explaining Player Logs and How Important they Are to a Bug Report
 
 > [!TIP]
-> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened through out your current Game Launch Play Through
+> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your current Game Launch Play Through
 
 > [!TIP]
-> Player Logs (Player.log) are basically a history of what Happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
+> Player Logs (Player.log) are basically a history of what has happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
 >
-> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being replaced after each launch.
+> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
 
 > [!TIP]
-> Doing this and then still providing Logs with a Bug Report will leave myself, and likely yourself confused as to the initial cause of the bug as all we have now to go off is ***only*** the end bug or in other words the end result of a series of events that led to this end bug.
+> Doing this and providing Logs with a Bug Report will leave myself, and likely yourself confused as to what the initial cause of the bug was, as all we have to go off now is ***only*** the end bug or in other words the end result of a series of events that led to this end bug.
 >
-> Even if this 'End Result' or 'Secondary Patch/Bug' is patched it still leaves the Pathway to the bug vulnerable (Root Cause/Bug) and now may leave certain players including yourself in a death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle, munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue.
+> Even if this 'End Result' or 'Secondary Patch/Bug' is Fixed and Patched it still leaves the Pathway (Root Cause/Bug) to the bug vulnerable and now may leave certain players including yourself in a death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle, munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue.
 
 >[!TIP]
->So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are fine explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
+>So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are more than willing explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
+
+## Difference Between Relaunching the Game and Reloading my Save?
 
 > [!IMPORTANT]
-> Another helpful tip/fun fact in regards to Player Logs and 'Re-Loading' your Game is that returning to the Main Menu and then Re-Loading your Save is the exact same Result as fully exiting and Relaunching the entire Game, the amazing upside to only returning to the Main Menu will maintain integrity of the Player Log Files and avoid loss of the initial Bug when attempting multiple Re-Loads, As remaining on an active singular launch continues to dump Logs to the Existing Log File, rather than Disposing of the previous Log File and starting a fresh one after each launch.
+> Another helpful tip/fun fact in regards to Player Logs and 'Re-Loading' your Game is that returning to the Main Menu and then Re-Loading your Save is the exact same Result as fully exiting and Relaunching the entire Game, the amazing upside to only returning to the Main Menu is that it will maintain integrity of the Player Log Files and avoid loss of the initial Bug when attempting multiple Re-Loads, As remaining on an active singular launch continues to dump Logs to the Existing Log File, rather than Disposing of it and starting a fresh one after each launch.
 
 ## Some helpful examples of Bug Reports
 

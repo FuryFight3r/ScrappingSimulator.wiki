@@ -13,6 +13,7 @@ The first thing to look into before posting your own Bug Report is to check if s
 You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+label%3ABUG) (using the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue in the Search Bar, along with your search terms also consider disabling the 'isopen' and enabling the 'Bugs' filters to only show Bug Reports, including Closed Reports which Closed 'Pending More Info' Reports may be waiting for someone just like you to provide the missing puzzle piece in solving the unsolvable.
 
 ### Example Search Terms might include:
+
 ```
 'Time Frozen'/'Slow Time'/'Fast Time'
 
@@ -40,7 +41,8 @@ Would suffice enough, even something as effortless as signifying you would have 
 > [!TIP]
 > If you do notice the OPs report is missing Logs, even just providing your Logs alongside the OPs Logs can help tremendously (If of course you are experiencing the Same/Similar enough issue to them), which can lead to finding alternate paths to the [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug, which could be the determining factor between an unfixable Bug and a Bug that can be fixed in a few Minutes.
 
-### Example of an exceptional comment on another Users Report could be:
+### Example of an exceptional comment on another Users Report could be something akin to:
+
 ```
 I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'.
 I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma
@@ -49,7 +51,9 @@ Which could this mean this Bug is only happening to 'Comma Decimal (Euro) Users'
 Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this
 issue; stating something about v0,36 could not be converted into a usable number or something along those lines.
 
-I also provided my Save File which you can hopefully use to Confirm and Verify the Bugs existence on your own system, given this bug isn't actually Region/User specific.
+I also provided my Save File which, 
+hopefully you can use to Confirm and Verify the Bugs existence on your own system,
+given this bug isn't actually Region specific, which I understand may not be repeatable on your end, using my Save File if it is Region Specific.
 
 [Player.log] + [Player-prev.log] + [Scrapping_Simulator_Data.es3]
 ```

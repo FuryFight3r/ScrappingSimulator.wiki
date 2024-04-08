@@ -1,15 +1,15 @@
 ## First step
 
-The first thing to look into before posting your own bug report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary duplicate.
+The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
 
-You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms.
+You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
 
-If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information as a comment to the already existing Bug Report to further help us fix the issue.
+If you find that someone else has already posted the bug, instead of creating an identical/duplicate issue you could add your information as a comment to the already existing Bug Report to further help fix the issue.
 
 Example:
 > I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'
 
-> Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors pertaining to this issue.
+> Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors linked to this issue.
 
 > [Player.log] + [Player-prev.log]
 
@@ -19,37 +19,47 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue feel
 ## Posting your Bug Report
 
 > [!WARNING]
-> Reports with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is recieved within the week.
+> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only Admins and the OP can re-open the issue.
 > 
 > This is to help reduce clutter and the 'Fix my issue... BYEEE' attitude on the Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which keeps development moving forward rather than being stuck on a mysterious bug for an unknown amount of time.
 >
-> If affected by Report Closure don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to your life.
+> If affected by Report Closure don't fret, simply include the missing information and Re-Open the Issue at your convenience, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication, if you prefer to just report the bug and get back to life.
 ---
 > [!TIP]
-> If your bug report pertains to an object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 
+> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? 
 
 > [!TIP]
-> Additionally, for any other unusual occurrences, consider accessing the Commands panel (accessible via [F1] or Tilde [~/`]), which offers solutions for some known bugs.
+> Additionally, for any other unusual occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] In-Game, which offers solutions for some known/common bugs - Some Commands may now be redundant as patches have rolled out and won't do anything unless you are affected by the entered commands linked bug in most cases.
 
 > [!TIP]
-> If you believe you've discovered the reproduction steps to a Bug on the Commands Panel or to any bug for that matter, please share this to hopefully solve the Root Cause of the Bug, rather than relying on a Command Band-Aid to temporarily fix the issue.
+> If you believe you've discovered the reproduction steps to a Bug linked on the Commands Panel or to any bug for that matter, please share this and Create a Bug Report to hopefully solve the Root Cause of the Bug, rather than relying on a Command Band-Aid to temporarily & repeatedly fix the issue.
+
+> [!IMPORTANT]
+> Persistent issues requiring frequent command usage for a resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, player stuck instances, fixes for players returning from very early Game Saves etc, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
 
 > [!TIP]
-> Persistent issues requiring frequent command usage for resolution is not typical. Commands are intended as a one-time use to correct/fix broken data, code death loops, or player stuck instances, rather than to serve as a recurring means of repair. If you encounter such issues, consider creating a bug report in relation to this issue.
+> It is always advised to provide as much information as possible when creating a Bug Report, it may take a few minutes longer making the report, but could shave weeks off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story and to the bottom of the cause of the bug.
+>
+>In Saying this; that is where ***Player Logs*** play a huge part in helping explain what has happened, and how it happened, to allow me to come up with a logical fix and patch it, not only to find and patch the root Bug that causes said issue, but also find and create a secondary patch that resolves players data affected by this issue to avoid them starting their Save over again and losing progress.
+>
+> There is now over 500 lines of Code that runs within the Loading process that checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress, even players returning from all the way back from the ~v0.27 Update over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss, which this small 60 Line segment of code has remained dormant for most it's life (3 Years) within this Fixing Method since now most active users have already well and truly transitions past this Update Number in their Save File.
+>
+> I didn't have to go through the hard work of creating these systems, and some indie games I've seem just avoid it all together and tell users to start over each major update; for the sake of preserving what little community we've built and from my own previous frustrations with games not doing this, I felt it would be better to incorporate such a system, which over time has been refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File unless you Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
+> 
+> Player Logs (Player.log) are basically a history of what Happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
+>
+> Now with that being said, if you've restarted the game a Hundred times trying to fix this problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being replaced after each launch, now all I, and likely yourself have to go off is ***only*** the end bug, or the as deemed above 'Secondary Patch/Bug'
 
-It is always advised to provide as much information as possible when creating a Bug Report, it may take a few minutes longer making the report, but could shave weeks off the time it takes to fix the problem.
-
-For example: "PlusBox2000 vanished" - Lacks information in every corner as I have no way of knowing how to repeat the error to fix it, Reports as such will simply be Ignored/Closed and or Removed.
-
-You could provide events leading up to the issue and the things that you tried to fix the issue yourself if possible.
-
-For example: "I started disassembling the PlusBox2000 then when I picked it back up off the disassembly desk, it just vanished, I looked in the bug box to see if it had been transported there but it seems like its completely gone from the game.
-The error I received in the console is: *********" - Is a great example of a bug report, it includes what you were doing before the bug happened, what you were doing when the bug happened, the things you have done yourself to try fix the issue as well as providing the Error Print out in the console which massively increases the chances of the bug being fixed as soon as possible.
-
-Providing Screenshots and or a Video of the bug you experienced is a excellent way to get your point across, this is where the old saying 'A picture is worth a thousand words' really comes into play - Understandably it is difficult sometimes to get media of a bug occurrence, especially if an object has vanished you cannot really take a photo of something that isn't there, however there are many different recording programs out there such as [NVIDIAs GeForce Experience](https://www.nvidia.com/en-us/geforce/geforce-experience/) which has features that automatically record your gameplay and you can save a Video Clip at any time, if you have a program as such it would be great to provide a video clip of the exact Bug occurrence that you experienced.
-
-Providing the Console Error Printouts is the most effective way of tracking down an issue, **you can check the Console at anytime In-Game by pressing 'F5'**.
-You can safely ignore anything that doesn't have a **_red '!'_** mark next to it, if you do happen to find any Red Error(s), make sure to click the error and then click the 'Copy' button below to copy the _entire_ error, providing only the Title of the error, in most cases does not yield any useful information, you must click the error to show the full error details. 
+> [!NOTE]
+> Here are some helpful examples of some exaggerated Bug Reports, which may give you some ideas on how you might want to present your own Bug Report:
+>
+> [[Manual Bug Report Example_0]]()
+>
+> [[Manual Bug Report Example_1]]()
+>
+> [[In-Game Bug Report Example_0]]()
+>
+> [[In-Game Bug Report Example_1]]()
 
 ## Ready to Report a Bug?
 

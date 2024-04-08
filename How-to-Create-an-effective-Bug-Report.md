@@ -145,14 +145,15 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 >
 > As a complete Dream Word Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages and complications and mass confusion.
 >
-> Example of a Root Bug:
+> ### Example of a Root Bug:
 > ```An example of a Root Bug could be that; while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input - This, at this current point has entered the territory/realm deemed as a 'Root Bug', or Pathway Bug as it is the Initial bug which has likely produced it's own unique Error Log linking to something along the lines of an Error correlating to that very specific Screw Object/Script Attached to the CD Drive```
 >
 > - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again after that little remedy.
 >
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.
 >
-> Continuing the Example: ```In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.
+> ### Beginning of Example of a Final Result Bug: 
+> ```In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.
 >
 > More than likely these new End/Final Result errors will happily to confuse both you and myself and make us believe that the error is in fact to do with the Screw Driver Object and or the Screw Driver Script with a sea of errors being produced stating the Screw Driver is broken, rather than the initial Cause, being the Screw Attached to the CD Drive, which you may or may not have already forgotten about.```
 >

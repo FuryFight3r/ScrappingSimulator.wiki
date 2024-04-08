@@ -9,7 +9,7 @@ If you find that someone else has already posted the bug, instead of creating an
 Example:
 > I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'
 
-> Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors pertaining to this issue in there.
+> Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors pertaining to this issue.
 
 > Player.log + Player-prev.Log
 

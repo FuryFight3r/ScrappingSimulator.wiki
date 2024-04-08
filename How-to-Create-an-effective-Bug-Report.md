@@ -5,9 +5,12 @@
 
 Already searched for a duplicate bug but didn't find one matching your own? Feel free to proceed to the [[Posting Your Bug Report]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#posting-your-bug-report) Section
 
+> [!TIP]
+> Already read over this Updated/Revised version of [[How to Create an Effective Bug Report]]() and just looking for a Refresher on something Specific? Checkout the Hierarchy over to the Right >>>> which breaks this entire documents contents into Linkable Sections for you to digest and review.
+
 The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
 
-You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) (with the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue.
+You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+label%3ABUG) (using the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue in the Search Bar, along with your search terms also consider disabling the 'isopen' and enabling the 'Bugs' filters to only show Bug Reports, including Closed Reports which Closed 'Pending More Info' Reports may be waiting for someone just like you to provide the missing puzzle piece in solving the unsolvable.
 
 ### Example Search Terms might include:
 ```
@@ -20,48 +23,58 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 'Hardware Store wont Open'/'Shops wont open'/'Shops remain closed', etc
 ```
 
-If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including Bug Solving info.
+If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including Bug Solving, Never before seen info.
 
 ### Commenting something as simple as; 
 ```Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points```
 
-Would suffice enough, even as effortless as signifying you would have Created an Identical Report by Signifying a 'Thumbs Up' emoji on the OPs Report to confirm it's happening to more than one person and there may be some System/Region Link or a Specific Series of Events as to why the Bug is occurring, also potentially explaining why it may or may not be happening on other systems that the game is typically tested on.
+Would suffice enough, even something as effortless as signifying you would have Created an Identical Report by giving a 'Thumbs Up' emoji on the OPs Report to confirm it's happening to more than one person and there may be some System/Region Link or a Specific Series of Events as to why the Bug is occurring, also potentially explaining why it may or may not be happening on other systems that the game is typically tested on.
 
 ### Should I report/flag another Users Issue Report if they are Lacking Information or Logs?  
 
 > [!CAUTION]
-> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, I feel my 'Pending More Info' & 1 Week Closure Timer should be suffice enough to get Rid of Time Wasting Reports, or giving some time for other users also experiencing the same/similar issue or even the OP if they didn't have much available time when initially creating the report to help fill in some Blacks, unless the conveyed Text/Images/Videos are Disturbing to you or Others or if they breach GitHub's TOS in some form. 
+> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, I feel my 'Pending More Info' & 1 Week Closure Timer should be suffice enough to get Rid of the select few Time Wasting Reports, or giving some time for other users also experiencing the same/similar issue or even the OP if they didn't have much available time when initially creating the report to help fill in some Blacks
+> 
+> Unless the conveyed Text/Images/Videos are Disturbing to you or if they breach GitHub's TOS in any form then please report these types of issues immediately so I can remove the offending User(s) and Post(s) from the platform promptly, Depending on the Severity, please try reach out to me (FuryFight3r) on Other Platforms if the Disturbing Post(s) are not removed promptly and pose great risk to the Community and others alike. 
 
 > [!TIP]
-> If you do notice the OPs report is missing Logs, even just providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to the [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug.
+> If you do notice the OPs report is missing Logs, even just providing your Logs alongside the OPs Logs can help tremendously (If of course you are experiencing the Same/Similar enough issue to them), which can lead to finding alternate paths to the [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug, which could be the determining factor between an unfixable Bug and a Bug that can be fixed in a few Minutes.
 
-### Example:
+### Example of an exceptional comment to another Users Report could be:
 ```
 I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'.
 I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma
-Which could potentially mean this Bug is only happening to 'Comma Decimal Users'?
+Which could this mean this Bug is only happening to 'Comma Decimal (Euro) Users'?
 
 Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this
-issue; stating something about v0,36 could not be converted or something along those lines.
+issue; stating something about v0,36 could not be converted into a usable number or something along those lines.
 
-[Player.log] + [Player-prev.log]
+I also provided my Save File which you can hopefully use to Confirm and Verify the Bugs existence on your own system, given this bug isn't Region/User specific.
+
+[Player.log] + [Player-prev.log] + [Scrapping_Simulator_Data.es3]
 ```
 
-Otherwise if you feel your Report is unique enough to warrant its own Issue and have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
+Otherwise if you feel your Report is unique enough to warrant its own Unique Issue and feel you have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
 
 ## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
 
 > [!TIP]
-> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer? Do keep in mind this Lost & Found Box is a Safety net to avoid Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map is not certainly not normal and if it was more than just a Once off and is repeatedly happening, please create a report on this Bug, Including how the object began continually falling through the map
+> If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer inside your House?
+>
+> Do keep in mind this Lost & Found Box is a Safety Net Feature incorporated to avoid players Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map to be picked up by the Lost & Found Box is certainly not intended or normal and if it was more than just a Random Once off and is repeatedly happening or if you've found a way to force it to happen, please create a report on this Bug, Including how the object began continually falling through the map, or how you were able to make the object continually fall through the map.
 
 ## Describing the Command Panel - Which can fix some Known/Common Bugs
 
 > [!TIP]
-> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs, with a List of available commands for you to enter.
+> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs, with a List of available commands for you to enter within the UI.
 > 
-> Some Commands may now be redundant as patches have rolled out in the past and won't do anything unless you are affected by the entered commands linked bug in most cases.
+> Some Commands may now be redundant as patches have rolled out over the years of this Commands Panels existence and likely won't do anything unless you are affected by the entered commands linked bug in most cases.
 > 
-> Nothing bad 'should' happen from entering all available commands, though keep in mind this system has functions/commands that physically modify and attempt to correct data in your Save File and Current Active Game Data and honestly anything is possible so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix Commands.
+> Nothing bad 'should' happen from entering any and all available commands, though keep in mind this system has functions/commands that physically modify and attempt to correct Stored Data in your Save File and some Commands Modify Current Active Real-Time Game Data and honestly anything is possible in the world of Game Dev/Programming so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix Commands as most commands are permanent and irreversible and are executed the very next frame after you click 'Enter Command' without warning, so make sure you are aware of the Commands Actions you are executing, before executing it.
+
+## Creating a Save File Backup
+
+> To safely play around with commands and minimising Risk in damaging your save file and progress, Copy and Paste your Current Save File to create a Duplicate Copy (Essentially Creating a Backup that cannot be Used or Modified by the Game), Scrapping Simulator will only EVER Read, Edit and Replace the File named 'Scrapping_Simulator_Data.es3' if this file is named anything else it will not be detected or modified by the game what so ever, you can have as many back ups as you like, again the only File that will be Used, Read and Modified is 'Scrapping_Simulator_Data.es3' all other files/backups will remain in their exact state they were in when being created.
 
 > [!TIP]
 > If you believe you've discovered the reproduction steps to a Bug linked on the Commands Panel or to any bug for that matter, please share this and Create a Bug Report to hopefully solve the Root Cause of potentially a Long Lost Mystical Phantom Bug, rather than relying on a Command/Reload Band-Aid to temporarily & repeatedly fix the issue.

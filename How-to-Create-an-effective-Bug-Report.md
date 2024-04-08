@@ -1,7 +1,7 @@
 ## First step
 
 > [!TIP]
-> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports if your experiencing the same
+> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports if your experiencing the same Issue/Bug
 
 The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
 

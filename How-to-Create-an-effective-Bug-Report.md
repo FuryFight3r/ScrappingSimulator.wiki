@@ -110,30 +110,6 @@ Otherwise if you feel your Report is unique enough to warrant its own Unique Iss
 >
 > When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the root Bug that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
-### Explaining the countless daunting hours invested in Keeping your Save Files alive and working for over 3 Years.
-
-> [!NOTE]
-> There is now well over 500 lines of Code that runs within the Loading process which checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress.
-> 
-> Even players returning from as early update as v0.27 over 3 Years ago can also return at anytime continuing on from their previous save with little to no data loss/issues, which this small ~100 Line segment of code has likely remained dormant for most it's life (3 Years) within this Fixing Method inside the Loading Process, since now most active/new users have already well and truly transitioned past this Update Number in their Save File and will never encounter this portion of code ever again in-game unless you can get your hands on an old Save File.
->
-> Truthfully I didn't have to go through all the hard work, effort and headache of creating, tweaking and consistently further refining and updating these systems and predicting potential issues each and every single update that Returning Users from varying Previous Versions may face upon deciding to return, or even Players that may never return for that matter, and Scrapping Simulator, Progression & Content wise I feel would have been **Far** better off without such a System; creating Safety Nets at preserving data for players that may or may not even ever return back to the Game.
->
-> Some indie games I've played previously and even recently seem to avoid it all together and will tell users to start over and Wipe Progress on occasions, or every major update in some bazar cases where it just doesn't seem necessary, which in turn can be a great way to trick steam into thinking the game is very popular, has great re-playability and High Average Play Hours by constantly making players start over; 
-> 
-> However for the sake of preserving what little, and ever so slowly growing Community we've built over the years and from my own previous frustrations with games I've played not having such a feature and losing precious progress constantly or randomly, I felt it would be better to incorporate this system, which over time has been tweaked and refined massively to fix a vast majority of problems that you may not even know is happening in the background when your loading your Save File on almost Every Update, unless you were to Record, Slow down and investigate each Loading Prompt Frame-by-Frame and or Check the Logs.
-
-> [!NOTE]
->So if you do happen to think; "Jeez I know this guy is working on this game all by himself with little to no funding and diminishing Time reserves, but jeez it just seems like nothing gets done and no progress is being made and Updates now are having less 'WOW Factor' and 'Community Hype' than ever before".
->
-> Please try to understand that it's not just a 'Game' I am Programming Solo, and it's not just a couple of scripts slapped on top of an asset flip, the Game Itself and it's Programming Contents is a very sensitive conjunction of vast amounts of Tiny, Small, Large & Massive Systems that 'should' all work in harmony with one another seamlessly and flawlessly on demand at a moments notice and at the click of a button (literally).
-> 
-> Below is a brief list of my Roles when it comes to Developing Scrapping Simulator - Inside and Out
->
-> Bare in mind, this is while also working a 'Real' Job as Scrapping Simulator is currently and I feel still will be for the foreseeable Future an absolute Loss, both in time & money wise, and I gather I severely and royally screwed myself with the Supply v Demand Ratio, so in order to keep food on the table, Bills Paid, Pets Fed and Healthy, Maintaining a Living situation, endless House Chores, because guess what, I'm not only Creating a Game entirely Solo, but also trying To live an actual Life and Learn my purpose in life all Solo with no more Family Members to look up to or query for guidance.
-
-### Explaining Player Logs and How Important they Are to a Bug Report
-
 > [!TIP]
 > Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your current Game Launch Play Through
 

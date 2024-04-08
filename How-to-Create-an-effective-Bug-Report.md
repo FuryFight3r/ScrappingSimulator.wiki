@@ -91,7 +91,7 @@ Otherwise if you feel your Report is unique enough to warrant its own Issue and 
 >
 > When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the root Bug that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
-## Explaining the countless daunting hours invested in Keeping your Save Files alive and working for over 3 Years.
+### Explaining the countless daunting hours invested in Keeping your Save Files alive and working for over 3 Years.
 
 > [!NOTE]
 > There is now well over 500 lines of Code that runs within the Loading process which checks what version each player is loading in from and applies patches/fixes/updates to objects/purchases/data changes, etc. All to save players from having to start over on mostly all Updates and preserving your progress.

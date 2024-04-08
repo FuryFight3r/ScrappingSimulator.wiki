@@ -3,35 +3,40 @@
 > [!TIP]
 > Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports if your experiencing the same Issue/Bug
 
+Already searched for a duplicate bug but didn't find one matching your own? Feel free to proceed to the [[Posting Your Bug Report]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#posting-your-bug-report) Section
+
 The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
 
 You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+is%3Aopen+label%3ABUG) and searching for similar Terms to your Issue.
 
-Example Search Terms might include:
-> 'Time Frozen'/'Slow Time'/'Fast Time'
+### Example Search Terms might include:
+```
+'Time Frozen'/'Slow Time'/'Fast Time'
 
-> 'PC Vanished'/'Item Vanished'
+'PC Vanished'/'Item Vanished'
 
-> 'Floating Item', etc.
+'Floating Item', etc.
+```
 
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including further info.
 
-Even something as simple as; 
-> Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points
+### Even something as simple as; 
+```Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points```
 
 Would suffice enough to confirm it's happening to more than one person and there may be some System/Region Link as to why the Bug is occurring, also explaining why it may not be happening on other systems that the game is typically tested on.
 
 If you do notice the OPs report is missing Logs or even just providing your Logs alongside the Ops or.. (wishful thinking I know) if you have the time to not only look into your own Errors within the Logs but also the OPs Logs and find any discrepancies between the errors received, it would greatly help if you could provide your logs also, to hopefully find alternate paths to the end bug, or potentially resolving the Missing Piece of the 'Root Cause' of the Bug.
 
-Example:
+### Example:
 ```
-I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y', I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma - Which could mean this \Bug is only happening to 'Comma Decimal Users'?
+I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'.
+I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma
+Which could potentially mean this Bug is only happening to 'Comma Decimal Users'?
 
-Seeing as they haven't provided any logs for this issue, here is mine which appears to have a few errors linked to this issue stating something about v0,36 could not be converted or something along those lines.
+Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this issue; stating something about v0,36 could not be converted or something along those lines.
 
 [Player.log] + [Player-prev.log]
 ```
-
 
 Otherwise if you feel your Report is unique enough to warrant its own Issue feel free to continue on.
  

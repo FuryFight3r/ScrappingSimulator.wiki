@@ -2,15 +2,13 @@
 
 > [!TIP]
 > Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting Scrappers alike with their Reports by commenting on or Reacting To them if your experiencing the same Issue/Bug is a great way to grow together as a community and get users conversing about Suggestions/Bugs and potentially confirming that said Bug may not have been a Once off, or User Specific Issue.
+> 
+> You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+label%3ABUG) (using the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue in the Search Bar.
 
 Already searched for a duplicate bug but didn't find one matching your own? Feel free to proceed to the [[Posting Your Bug Report]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#posting-your-bug-report) Section
 
 > [!TIP]
 > Already read over this Updated/Revised version of [[How to Create an Effective Bug Report]]() and just looking for a Refresher on something Specific? Checkout the Hierarchy over to the Right >>>> which breaks this entire documents contents into Linkable Sections for you to digest and review.
-
-The first thing to look into before posting your own Bug Report is to check if someone else has already posted it, or similar enough that it doesn't warrant a secondary Issue.
-
-You can check if the Bug has already been posted by [Clicking Here](https://github.com/FuryFight3r/ScrappingSimulator/issues?q=is%3Aissue+label%3ABUG) (using the [Middle Mouse Button] or [CTRL] + [LMB] to open in a new tab) and searching for similar Terms to your experienced Issue in the Search Bar.
 
 ---
 

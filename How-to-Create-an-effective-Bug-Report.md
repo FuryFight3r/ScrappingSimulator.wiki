@@ -17,8 +17,11 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 ### Example Search Terms might include:
 
 ```Time Frozen```/```Slow Time```/```Fast Time```
+
 ```PC Vanished```/```Item Vanished```
+
 ```Floating Item```/```Im flying```/```Stuck in air```/```Item surfing```.
+
 ```Hardware Store wont Open```/```Shops wont open```/```Shops remain closed```, etc
 
 ---

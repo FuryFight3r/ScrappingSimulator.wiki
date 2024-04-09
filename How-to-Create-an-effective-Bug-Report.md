@@ -1,7 +1,7 @@
 ## First step - Searching for Existing Bug Reports
 
 > [!TIP]
-> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting/Enhancing Scrappers alike with their Reports by commenting on or Reacting To them if your experiencing the same Issue/Bug is a great way to grow together as a community and get users conversing about Suggestions/Bugs and potentially confirming that said Bug may not have been a Once off, or User Specific Issue.
+> Looking out for Identical Reports to the Bug you Intend on Reporting & Assisting Scrappers alike with their Reports by commenting on or Reacting To them if your experiencing the same Issue/Bug is a great way to grow together as a community and get users conversing about Suggestions/Bugs and potentially confirming that said Bug may not have been a Once off, or User Specific Issue.
 
 Already searched for a duplicate bug but didn't find one matching your own? Feel free to proceed to the [[Posting Your Bug Report]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#posting-your-bug-report) Section
 
@@ -19,53 +19,53 @@ You can check if the Bug has already been posted by [Clicking Here](https://gith
 
 'PC Vanished'/'Item Vanished'
 
-'Floating Item'/'Im flying'/'Stuck in air'.
+'Floating Item'/'Im flying'/'Stuck in air'/'Item surfing'.
 
 'Hardware Store wont Open'/'Shops wont open'/'Shops remain closed', etc
 ```
 
-If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including Bug Solving, Never before seen info.
+## When should I comment on someone else's Report rather than Creating my own?
+
+If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information/experience of the bug as a comment to the already existing Bug Report to further bump the issue's priority and help fix the issue by potentially including Never before seen bug details.
 
 ### Commenting something as simple as; 
+
 ```Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points```
 
-Would suffice enough, even something as effortless as signifying you would have Created an Identical Report by giving a 'Thumbs Up' emoji on the OPs Report to confirm it's happening to more than one person and there may be some System/Region Link or a Specific Series of Events as to why the Bug is occurring, also potentially explaining why it may or may not be happening on other systems that the game is typically tested on.
+Would suffice enough, even as effortless as as an Emoji, signifying you would have Created an similar Report by giving a 'Thumbs Up' on the OPs Report.
 
-### Should I report/flag another Users Issue Report if they are Lacking Information or Logs?  
-
-> [!CAUTION]
-> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, I feel my 'Pending More Info' & 1 Week Closure Timer should be suffice enough to get Rid of the select few Time Wasting Reports, or giving some time for other users also experiencing the same/similar issue or even the OP if they didn't have much available time when initially creating the report to help fill in some Blacks
-> 
-> Unless the conveyed Text/Images/Videos are Disturbing to you or if they breach GitHub's TOS in any form then please report these types of issues immediately so I can remove the offending User(s) and Post(s) from the platform promptly, Depending on the Severity, please try reach out to me (FuryFight3r) on Other Platforms if the Disturbing Post(s) are not removed promptly and pose great risk to the Community and others alike. 
-
-> [!TIP]
-> If you do notice the OPs report is missing Logs, even just providing your Logs alongside the OPs Logs can help tremendously (If of course you are experiencing the Same/Similar enough issue to them), which can lead to finding alternate paths to the [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug, which could be the determining factor between an unfixable Bug and a Bug that can be fixed in a few Minutes.
-
-### Example of an exceptional comment on another Users Report could be something akin to:
+### Example of a detailed comment on another Users Report could be something akin to:
 
 ```
 I too am having the same/similar to issue @Such&Such, my 'X' does then same thing when attempting to do 'Y'.
 I noticed OP has selected the Comma Decimal selection, I also have my Decimal Number Symbol Displayed as a Comma
-Which could this mean this Bug is only happening to 'Comma Decimal (Euro) Users'?
+Could this mean this bug is only occurring to Euro Users (and others that use Comma Decimals)?
 
 Seeing as OP hasn't provided any logs for this issue, here is mine which appears to have a few errors linked to this
 issue; stating something about v0,36 could not be converted into a usable number or something along those lines.
 
-I also provided my Save File which, 
-hopefully you can use to Confirm and Verify the Bugs existence on your own system,
-given this bug isn't actually Region specific, which I understand may not be repeatable on your end, using my Save File if it is Region Specific.
-
 [Player.log] + [Player-prev.log] + [Scrapping_Simulator_Data.es3]
 ```
 
-Otherwise if you feel your Report is unique enough to warrant its own Unique Issue and feel you have gained suffice knowledge on providing Comments if a Bug is already Listed, feel free to continue on.
+> [!TIP]
+> If you do happen to find a similar Bug Report to what you would have created, providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to an [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug, which could be the determining factor between a Bug that sits unfixed for Months and a Bug that can be fixed in a few Minutes.
+
+## Should I report/flag another Users Issue Report if they are Lacking Information or Logs?  
+
+> [!IMPORTANT]
+> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, the 'Pending More Info' & 1 Week Closure Time should be suffice enough to minimise the growing amount of Reports that don't provide enough usable information for me to find and create a logical Fix
+>
+> A week of waiting for a response I feel gives ample time for the OP to provide missing info, as well as Other Users that may be experiencing this same bug to fill in some blanks should they choose. While more importantly keeping me progressing forward with the game Content and Global Bugs..
+
+> [!CAUTION]
+> Unless the conveyed Text/Images/Videos are Inappropriate or if they breach GitHub's TOS in any form then please report these types of issues immediately so I can remove the offending User(s) and Post(s) from the platform promptly, Depending on the Severity, please try reach out to me (FuryFight3r) on Other Platforms if the offending Post(s) are not removed promptly and pose risk to the Community and others alike.
 
 ## Some Helpful Tips that may Fix your Problem without the Need of a Bug Report
 
 > [!TIP]
 > If your bug report pertains to an Object disappearing or falling through the ground, have you considered checking the Lost & Found Box adjacent to your Personal Computer inside your House?
 >
-> Do keep in mind this Lost & Found Box is a Safety Net Feature incorporated to avoid players Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map to be picked up by the Lost & Found Box is certainly not intended or normal and if it was more than just a Random Once off and is repeatedly happening or if you've found a way to force it to happen, please create a report on this Bug, Including how the object began continually falling through the map, or how you were able to make the object continually fall through the map.
+> Do keep in mind this Lost & Found Box is a Safety Net Feature incorporated to avoid players Losing Objects forever and never being able to retrieve them, though repeated behaviour of objects falling through the map and transported to the Lost & Found Box is certainly not intended or normal and if it was more than just a Random Once off and is repeatedly happening or if you've found a way to force it to happen, please create a report on this Bug, Including how the object began continually falling through the map, or how you were able to make the object continually fall through the map.
 
 ## Describing the Command Panel - Which can fix some Known/Common Bugs
 
@@ -160,12 +160,12 @@ Otherwise if you feel your Report is unique enough to warrant its own Unique Iss
 >
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.
 >
-> ### Beginning of Example of a Final Result Bug: 
-> ```In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.
+> ### Example of a Final Result Bug: 
+> ```In this fake scenario you return to Scrapping and Pickup the Screw driver to find that now Nothing at all can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver.```
 >
-> More than likely these new End/Final Result errors will happily to confuse both you and myself and make us believe that the error is in fact to do with the Screw Driver Object and or the Screw Driver Script with a sea of errors being produced stating the Screw Driver is broken, rather than the initial Cause, being the Screw Attached to the CD Drive, which you may or may not have already forgotten about.```
+> ```More than likely these new End/Final Result errors will happily to confuse both you and myself and make us believe that the error is in fact to do with the Screw Driver Object and or the Screw Driver Script with a sea of errors being produced stating the Screw Driver is broken, rather than the initial Cause, being the Screw Attached to the CD Drive was the cause for Destroying the Screw Driver, which by now you may or may not have already forgotten about.```
 >
-> Even with a spam of Screw Driver Related Errors in this fake scenario it had absolutely nothing to do with the Screw Driver or the Screw Driver Script itself at all, it was all the cause of the Initial Root Bug of a Specific Issue with that Very Specific Screw the decided to mangle Data within the Screw Driver Script, thus Only Throwing 1 miniscule error Initially, to then be followed by a Barrage of (in some cases) complete un-related errors, that may lead you to believe that the Screw Driver is the Problem, not the Screw Item that was the Initial Cause.
+> Even with a spam of Screw Driver Related Errors in this fake scenario it had absolutely nothing to do with the Screw Driver or the Screw Driver Script itself at all, it was all the cause of the Initial Root Bug with that Very Specific Screw the decided to destroy/break Data within the Screw Driver Script, thus Only Throwing 1 miniscule error Initially about the Screw, to then be followed by a Barrage of (in some cases) complete un-related errors, that may lead you to believe that the Screw Driver is the Problem, not the Screw Attached the the CD Drive that was the Initial Cause.
 
 ## Some helpful examples of Bug Reports
 

@@ -125,27 +125,22 @@ issue; stating something about v0,36 could not be converted into a usable number
 > When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!IMPORTANT]
-> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your game session including each and every error that was produced during that session, The 'Player.log' File contains the Last/Current Launches Log Output and the Player-prev.log contains your Previous Launches Output Logs.
+> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your game session including each and every error that was produced during that session, The 'Player.log' File contains the Last Launches Log Output and the Player-prev.log contains your Previous Launches Output Logs - Only TWO Log files are Kept at a time meaning the .
 
 > [!TIP]
 > Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
 
-> [!TIP]
-> Doing this and providing Logs with a Bug Report will leave myself, and likely yourself confused as to what the initial cause of the bug was, as all we have to go off now is ***only*** the [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') or in other words the end result of a series of events that led to this [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug').
->
-> Even if this [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') is Fixed and Patched it still leaves the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') vulnerable and now may leave certain players including yourself in a code death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle - This is where we need to destroy that 'Fall into Bug' parts, as if that can be fixed, there is no need for Band-Aid Patches fixing subsequent Bugs that Follow a [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug'), munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue if this isn't handled automatically.
-
 >[!TIP]
-> So please be a little mindful about restarting your game trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been able to be used to fix the Root Bug.
+> Please be a little mindful about excessively restarting your game trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been able to be used to fix the Root Bug - Which can make fixing your Bug very difficult.
 
 ## How do I get my Log Files?
 
 > [!IMPORTANT]
-> The easiest way to save yourself time is the In-Game [F8] Bug Reporting feature, it does all this for you at the Click of a Button! No need to go digging through User Files trying to figure out where they are, this Bug Reporting Interface does all that for you!
+> The best way to save yourself time is by using the In-Game [F8] Bug Reporting feature, it does this for you at the Click of a Button! No need to go digging through User Files trying to figure out where they are.
 >
 > If you still prefer to use the 'Manual Reporting' over the In-Game [F8] Reporting, that's fine, but don't forget to upload your Log files!
 >
-> There is many options for finding your Player Log Files, if In-Game clicking the [Save File Directory] button in the 'Quick Links' part of the Pause Menu In-Game or 'Quick Links' UI on the Main Menu.
+> There is many options for finding your Player Log Files, if In-Game clicking the [Save File Directory] button in the 'Quick Links' part of the Pause Menu In-Game or 'Quick Links' UI on the Main Menu in a Similar spot to the In-Game Pause Menu one.
 >
 > Alternately you can Follow this outdated guide to do the whole lot manually if you prefer: [[GitHub - Where to find Scrapping Simulator Save File/Logs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Where-to-find-Scrapping-Simulator-Save-File-and-Error-Logs)
 

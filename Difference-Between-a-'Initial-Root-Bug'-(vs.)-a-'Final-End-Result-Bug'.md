@@ -51,5 +51,8 @@
 
 > [!IMPORTANT]
 > This is how we end up with 'Band-Aid' patches where the End Result can be patched up with a bit of cheap sticky tape as that is the only error been provided/noticed and reported by the User facing the Problem, but the Root Bug is still at large and is still causing issues for potentially every User, and the Above Band-Aid Patch is constantly needed to be re-ran in code (munching your precious computing power) in order to Fix the repeating Root Bug that hasn't yet been discovered/found - Which in this fake scenario could have been avoided if the User hadn't tried self remedy techniques of Restarting the Game and Destroying the only evidence of the Root Bug that may have existed.
->
+
+For More information on Difference Between Exiting & Relaunching vs. Returning to Menu and Reloading, [Click Here](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F)
+
+> [!IMPORTANT]
 > Now with that being said, in this fake scenario, if that End Bug was patched and is the one and only Pathway/End Bug from from the Root Bug, now that a Band-Aid has been applied, this Error may never get noticed again, despite that 1x Screw attached to the PC still being Broken and causing the Screw Driver to become Bugged, now every time a Player clicks that Broken Screw, it may still produce an error in regards to; 'Hey i'm still broken, plz fix me', but the Patch code is detecting that the Screw Driver has become Bugged after the fact of this Random Undiscovered Root Bug and repairs the Screw Driver... Not the Broken Screw, and Following users may never notice that an issue had actually occurred as the Band-Aid Patch kept their game from breaking due to the End Bug popping into existence and the Patch catching/Fixing it.

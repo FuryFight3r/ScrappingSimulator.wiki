@@ -140,7 +140,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 >Keep in mind that Exiting and NOT relaunching the game will keep Both Log Files intact as they were prior to exiting. Until your next Game Launch which will then Dispose of the Previous History of Logs (Player-prev.log) and replace that previous file with what use to be the Current (Player.log) one, and the New Current (Player.log) one will be a fresh clean slate ready for new Logs of your Current Launch.
 
 > [!TIP]
-> Only fully exit and Relaunch as an absolute last resort and only do it once, if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] will Contain the Initial Bug and its path way/reasoning for why the Bug Happened and what Initially Broke to cause the bug/error, and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an 'end result' Bug which I may be able to describe better in my example below.
+> Only fully exit and Relaunch as an absolute last resort and only do it once if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] will Contain the Initial Bug and its path way/reasoning for why the Bug Happened and what Initially Broke to cause the bug/error, and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an 'end result' Bug which I may be able to describe better in my example below.
 
 ## What is the Difference Between a 'Initial/Root/Pathway Bug' vs. an 'End/Final Result Bug'
 
@@ -169,9 +169,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 >
 > After filing a Root Bug report, you can freely try your self help remedies without fear of Losing this precious Root Bug Error Log and becoming confused once a sea of random other unrelated Final Bug errors start coming in Due to the Initial Root Bug 
 >
-> If the Root Bug wasn't noticed initially then the wave of errors that generally follow a Root Bug can and will skew your theory/thesis on why the Bug Happened in the first place - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug - Which results in similar bug reports to my breif Example Below.
-
-
+> If the Root Bug wasn't noticed initially then the wave of errors that generally follow a Root Bug can and will skew your theory/thesis on why the Bug Happened in the first place - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug - Which results in similar bug reports to my brief [Skewed Example](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-bug-report-with-a-skewed-thesis-on-why-the-bug-happened-due-to-not-noticing-the-root-bug).
 
 > [!NOTE]
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.

@@ -24,7 +24,9 @@
 In code this may show as something like:
 
 `if such&such is NOT NULL
+
     then perform these actions as normal
+
 end`
 
 This small segment of code shows that said action will run when and ***ONLY*** when 'such&such' is not equal to NULL - however you may notice there is no exception to the fact.. What happens if 'such&such' IS NULL? Nothing... Literally nothing, no Log Print Outs, No Errors, No Visible Failures, only that what ever was suppose to happen if those parameters _were_ met, never Initialized - And as far as the Game/Code are concerned is everything is working perfectly, It's just sitting there waiting patiently for 'such&such' to not equal NULL which may never come.

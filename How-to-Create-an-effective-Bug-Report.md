@@ -90,6 +90,14 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 ---
 
+## Some Helpful Scrapping Simulator GitHub Links
+
+[[Difference Between Closing & Relaunching vs. Returning to Menu and Reloading?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F) - Describes in detail the very small but important difference between Fully Exiting, or Just Returning to the Menu.
+
+[[Difference Between a 'Root Bug' (vs.) a 'End Result Bug'?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug')
+
+---
+
 ## Posting your Bug Report
 
 ### Closure of Report if Lacking Information

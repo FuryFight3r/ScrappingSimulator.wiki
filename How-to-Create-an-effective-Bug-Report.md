@@ -140,7 +140,18 @@ issue; stating something about v0,36 could not be converted into a usable number
 > Even if this [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') is Fixed and Patched it still leaves the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') vulnerable and now may leave certain players including yourself in a code death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle - This is where we need to destroy that 'Fall into Bug' parts, as if that can be fixed, there is no need for Band-Aid Patches fixing subsequent Bugs that Follow a [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug'), munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue if this isn't handled automatically.
 
 >[!TIP]
-> So please be a little mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been used to fix the Bug.
+> So please be a little mindful about restarting your game trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been able to be used to fix the Root Bug.
+
+## How do I get my Log Files?
+
+> [!IMPORTANT]
+> The easiest way to save yourself time is the In-Game [F8] Bug Reporting feature, it does all this for you at the Click of a Button! No need to go digging through User Files trying to figure out where they are, this Bug Reporting Interface does all that for you!
+>
+> If you still prefer to use the 'Manual Reporting' over the In-Game [F8] Reporting, that's fine, but don't forget to upload your Log files!
+>
+> There is many options for finding your Player Log Files, if In-Game clicking the [Save File Directory] button in the 'Quick Links' part of the Pause Menu In-Game or 'Quick Links' UI on the Main Menu.
+>
+> Alternately you can Follow this outdated guide to do the whole lot manually if you prefer: [[GitHub - Where to find Scrapping Simulator Save File/Logs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Where-to-find-Scrapping-Simulator-Save-File-and-Error-Logs)
 
 ## Some helpful examples of Bug Reports
 

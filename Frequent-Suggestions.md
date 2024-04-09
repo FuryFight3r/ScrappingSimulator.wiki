@@ -1,7 +1,7 @@
 ## Scrapping Simulator Frequent Suggestions
 
 ```Make Scrapping Simulator Multiplayer.```
-* Scrapping Simulator will **not** be a Multiplayer or Co-op game, there has been a lot of thought about it, however the game is in no way structured to support Multiplayer or Co-op and some aspects seem plausible for Multiplayer or Co-op however most of the concept of the game just does not support it. On top of this I am sorely lacking the experience to be able to throw each and every Major feature into my first game, without expecting Major Complications.
+* Scrapping Simulator unfortunately will **not** be a Multiplayer or Co-op game, there has been a lot of thought about it, however the game is in no way structured to support Multiplayer or Co-op and some aspects seem plausible for Multiplayer or Co-op however most of the concept of the game just does not support it. On top of this I am sorely lacking the experience to be able to throw each and every Major feature into my first game, without expecting Major Complications.
 
 ---
 
@@ -10,7 +10,7 @@
 
 ---
 
-```Add Cables/Wires to eWaste Items.```
+```Add Cables/Wires to E-Waste Items.```
 * There are plans to add Copper Wires to Scrapping Simulator, the issue I am facing is how to make it performant (doesn't cause FPS Issues), While also having an effective and efficient way about Implementing Wires into not only All Existing Objects, but also a way to make adding New items to the game a breeze, without meticulously placing & modelling each and every single wire by hand.
 
 ---

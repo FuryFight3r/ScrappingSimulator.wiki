@@ -169,7 +169,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 >
 > After filing a Root Bug report, you can freely try your self help remedies without fear of Losing this precious Root Bug Error Log and becoming confused once a sea of random other unrelated Final Bug errors start coming in Due to the Initial Root Bug 
 >
-> If the Root Bug wasn't noticed initially then the wave of errors the generally follow a Root Bug can and will skew your theory on why the Bug Happened in the first place with this sea of random unrelated errors that generally follow a Root Bug occurrence - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug.
+> If the Root Bug wasn't noticed initially then the wave of errors that generally follow a Root Bug can and will skew your theory/thesis on why the Bug Happened in the first place - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug - Which results in similar bug reports to my breif Example Below.
 
 
 
@@ -187,7 +187,9 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 > [!IMPORTANT]
 >As explained above in the [[Difference Between Closing/Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#what-is-the-difference-between-closing--relaunching-the-game-vs-exiting-to-main-menu-and-reloading-my-save) now that the game has been restarted more than once, the first 'Root Bug' Error Log is now gone, and may never be able to be re-produced again without very specific Steps involved to reproduce it.
->
+
+### Example of a Bug Report with a skewed Thesis on why the Bug Happened due to not noticing the Root Bug
+> [!IMPORTANT]
 >So in this fake scenario creating a user bug report, the Report may be more directed in a fashion of;
 >```Screw driver is broken, I've tried everything to fix it, but nothing works, the screw driver wont let me take any screws off at all - The only error I saw in the Logs is a spam of: ERROR: Null reference exception - Scripts/Tool_Scripts/Phillips_Head_Screwdriver_Script.cs - Tools Item Transform was Null - No other errors were found within the logs so it HAS to be the Screw Driver that is broken```
 >

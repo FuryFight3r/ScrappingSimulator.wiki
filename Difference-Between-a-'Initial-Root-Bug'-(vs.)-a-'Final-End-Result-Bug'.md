@@ -18,14 +18,14 @@
 > [!NOTE]
 > - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again after that little remedy.
 
-### My Advice
+
 > [!CAUTION]
-> The best advice I can give is, the Moment you Notice something break or any unintended action happen; STOP; Take a moment and relax, no need to start spamming buttons, or getting frustrated trying to fix something that likely can't be fixed by the End User - Take a moment and chill - Scrapping Simulator is suppose to be a relaxing game after all, Take a deep breath and try understand what has just happened to you and HOW it happened to you, which can greatly help you in creating a Thorough and Detailed Bug Report.
+> ### My Advice
+> The best advice I can give is, the moment you notice something break or any unintended action happen; STOP; Take a moment and relax, no need spam buttons, or get frustrated trying to fix something that likely can't be fixed by the End User - Take a moment and chill - Scrapping Simulator is suppose to be a relaxing game after all, Take a deep breath and try understand what has just happened to you and HOW it happened to you, which can greatly help you in creating a Thorough and Detailed Bug Report.
 >
 > ***BEFORE*** trying ***ANY*** self help remedy tricks of Re-Loading, Restarting Game, Trying this, Trying that etc, take a moment to Look at the Debug Logs [F5] and check to make sure you haven't just stumbled across the Holy Grail known as a Root Bug - If you have, Great Job! You should create a Bug Report that will allow me to Fix the Root Bug and Subsequently all following End/Final Bugs that came with it.
 >
-> After filing a Root Bug report, you can freely try your self help remedies without fear of Losing this precious Root Bug Error Log and becoming confused once a sea of random other unrelated Final Bug errors start coming in Due to the Initial Root Bug 
->
+> After filling out a Bug report for your Discovered Root Bug, feel free try your self help remedies without fear of Losing track of, or forgetting how you went about achieving this precious Root Bug and becoming lost and confused once a sea of random other Final Bug errors start coming in - Keep in mind this can lead to further Issues and Complications with your Save File and Game Operation if you Continue to prod at a Root Bug.
 >
 > If the Root Bug wasn't noticed initially then the wave of errors that generally follow a Root Bug can and has skewed players theory/thesis on why the Bug Happened in the first place - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug - Which results in similar bug reports to my brief [Skewed Example](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Initial-Root-Bug'-(vs.)-a-'Final-End-Result-Bug'#example-of-a-bug-report-with-a-skewed-thesis-on-why-the-bug-happened-due-to-not-noticing-the-root-bug) Below.
 
@@ -58,7 +58,20 @@
 > Now with that being said, in this fake scenario, if that End Bug was patched and is the one and only Pathway/End Bug from from the Root Bug, now that a Band-Aid has been applied, this Error may never get noticed again, despite that 1x Screw attached to the PC still being Broken and causing the Screw Driver to become Bugged, now every time a Player clicks that Broken Screw, it may still produce an error in regards to; 'Hey i'm still broken, plz fix me', but the Patch code is detecting that the Screw Driver has become Bugged after the fact of this Random Undiscovered Root Bug and repairs the Screw Driver... Not the Broken Screw, and Following users may never notice that an issue had actually occurred as the Band-Aid Patch kept their game from breaking due to the End Bug popping into existence and the Patch catching/Fixing it.
 
 > [!NOTE]
-> - Bare in mind, sometimes Self Help Remedies aren't the best solution in the Case of Scrapping Simulator, they can at times open a can of worms that just digs you into a deeper hole and creates further Complications with your Save File or Game's Behaviour - so attempt them at your own Risk. - If this leaves you think 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[My Advice]]() is my best advice, if you do not wish to waste the time creating a Bug Report, That's fine, but don't expect me to waste my time fixing your Save File if it becomes broken due to self fix attempts or Loss of the Root Bug. In that case it would be better for you to just start a new Save, or Wait until someone that else that finds the Root Bug to report the Issue for you.
+> - Bare in mind, sometimes Self Help Remedies aren't the best solution in the Case of Scrapping Simulator, they can at times open a can of worms that just digs you into a deeper hole and creates further Complications with your Save File or the Game's Behaviour - So attempt them at your own Risk.
+> 
+> If this leaves you think 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[My Advice]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Initial-Root-Bug%27-%28vs.%29-a-%27Final-End-Result-Bug%27/_edit#my-advice) is my best advice, if you do not wish to waste the time creating a Bug Report, That's fine, but don't expect me to waste my time fixing your Save File if it becomes broken due to self fix attempts or Loss of the Root Bug. In that case it would be better for you to just start a new Save, or Wait until someone that else that finds the Root Bug to report the Issue for you.
+>
+> Granted if this is a Global Bug that I can easily replicate it, given any brief description it will be fixed regardless. But if it's a 'You Problem' that was self inflicted then demanding me to fix a 'You Problem' without providing sufficient Steps/Logs/Description to be able to fix 'Your Problem' is not on my not on my List of things to accomplish for Scrapping Simulator. 
+>
+> Some of you may notice I go above and beyond to ensure every player can play the game to the best of their ability, even going as far to accepting Players Save Files and individually Fixing each one and sending it back to them after either an Update breaks it or even Self Inflicted mistakes to ensure players can get back to scrapping ASAP, even before Updates were released if Players are waiting for a bug fix/patch to be released I'd fix their Save Files to ensure they didn't have to wait around for the patch. It would be nice if some reciprocation was returned in regards to Bug Reports and a bit more effect put into them.
+>
+> Don't get me wrong there are some dedicated veteran users that I could never fault and have always provided detailed reports, and even though sometimes may initially forgot to upload their Log Files, though after asking for them it's usually not an issue - But as of late I am noticing a growing amount, of lack lustre reports that just do not accurately describe what the player is ACTUALLY experiencing, given a very brief description, no media, no Player Logs and no Reproduction Steps, which makes it near impossible for me to Find the Bug, I often see these reports as a sugar coated version of: 
+
+```Title: "Games Broke"
+Description: "Here's my problem, Fix it"
+Reproduction Steps: "You made the game.. you figure out how I got here."```
+
 
 >[!IMPORTANT]
 > This is why Finding and Fixing the Root Bug is incredibly important as Fixing this one Singular Root Bug can close the door to many End Result Bugs, the Band-Aid can then finally be pulled off of all affected End Result Bugs, As the passageway to get to the End Result bug(s) was severed and can no longer be accessed.

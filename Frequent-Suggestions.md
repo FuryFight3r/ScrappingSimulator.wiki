@@ -1,7 +1,7 @@
 ## Scrapping Simulator Frequent Suggestions
 
 ```Make Scrapping Simulator Multiplayer.```
-* Scrapping Simulator unfortunately will **not** be a Multiplayer or Co-op game, there has been a lot of thought about it, however the game is in no way structured to support Multiplayer or Co-op and some aspects seem plausible for Multiplayer or Co-op however most of the concept of the game just does not support it. On top of this I am sorely lacking the experience to be able to throw each and every Major feature into my first game, without expecting Major Complications.
+* Scrapping Simulator unfortunately will **not** be a Multiplayer or Co-op game, there has been a lot of thought about it, however the game is in no way structured to support Multiplayer or Co-op and some aspects seem plausible for Multiplayer or Co-op however most of the concept of the game just does not support it. On top of this I am sorely lacking the experience to be able to throw each and every Major feature into my public first game, without expecting Major Complications.
 
 ---
 

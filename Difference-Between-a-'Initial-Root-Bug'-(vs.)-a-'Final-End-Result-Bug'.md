@@ -62,15 +62,17 @@
 > 
 > If this leaves you think 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[My Advice]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Initial-Root-Bug%27-%28vs.%29-a-%27Final-End-Result-Bug%27/_edit#my-advice) is my best advice, if you do not wish to waste the time creating a Bug Report, That's fine, but don't expect me to waste my time fixing your Save File if it becomes broken due to self fix attempts or Loss of the Root Bug. In that case it would be better for you to just start a new Save, or Wait until someone that else that finds the Root Bug to report the Issue for you.
 >
-> Granted if this is a Global Bug that I can easily replicate it, given any brief description it will be fixed regardless. But if it's a 'You Problem' that was self inflicted then demanding me to fix a 'You Problem' without providing sufficient Steps/Logs/Description to be able to fix 'Your Problem' is not on my not on my List of things to accomplish for Scrapping Simulator. 
+> Granted if this is a Global Bug that I can easily replicate it, given any brief description it will be fixed regardless. But if it's a 'You Problem' that was self inflicted then demanding me to fix a 'You Problem' without providing sufficient Steps/Logs/Description in order to fix 'Your Problem' is not on my not on my List of things to accomplish for Scrapping Simulator. 
 >
-> Some of you may notice I go above and beyond to ensure every player can play the game to the best of their ability, even going as far to accepting Players Save Files and individually Fixing each one and sending it back to them after either an Update breaks it or even Self Inflicted mistakes to ensure players can get back to scrapping ASAP, even before Updates were released if Players are waiting for a bug fix/patch to be released I'd fix their Save Files to ensure they didn't have to wait around for the patch. It would be nice if some reciprocation was returned in regards to Bug Reports and a bit more effect put into them.
+> Some of you may (or may not) notice I try my best to go above and beyond to ensure every player can play the game to the best of their ability, even going as far to accepting Players Save Files, individually Fixing each one and sending it back to them after either an Update breaks it or even Self Inflicted mistakes to ensure players can get back to scrapping ASAP, even Players were waiting for a bug fix/patch to be released, yet I'd accept and fix their Save Files to ensure they didn't have to wait around for the patch. It would be nice if some reciprocation was returned in regards to Bug Reports and a bit more effort put into them - In Short, Help me in Helping You.
 >
-> Don't get me wrong there are some dedicated veteran users that I could never fault and have always provided detailed reports, and even though sometimes may initially forgot to upload their Log Files, though after asking for them it's usually not an issue - But as of late I am noticing a growing amount, of lack lustre reports that just do not accurately describe what the player is ACTUALLY experiencing, given a very brief description, no media, no Player Logs and no Reproduction Steps, which makes it near impossible for me to Find the Bug, I often see these reports as a sugar coated version of: 
-
-```Title: "Games Broke"
-Description: "Here's my problem, Fix it"
-Reproduction Steps: "You made the game.. you figure out how I got here."```
+> Don't get me wrong there are some veteran users that I could never fault and have always provided on point reports, but as of late I am noticing a growing amount of lack lustre reports that just do not accurately describe what the player is ACTUALLY experiencing. More often than not Boasting a very brief description, no media, no Player Logs and no Reproduction Steps, which makes it incredibly difficult and time consuming, not only to Find a Bug given limited Information, but also to try get back in contact with the OP to provide more information which often results in radio silence, wasting my time and precious development time, I often see these reports as a sugar coated version of: 
+>
+>```Title: "Games Broke"```
+>```Description: "Here's my problem, Fix it"```
+>```Reproduction Steps: "You made the game.. you figure out how I got here."```
+>
+> Now reports as such will simply have the 'Pending More Info' label attached and I wont look any further into them until more information can be provided.
 
 
 >[!IMPORTANT]

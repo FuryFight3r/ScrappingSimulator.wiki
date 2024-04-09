@@ -10,8 +10,6 @@ Already searched for a duplicate bug but didn't find one matching your own? Feel
 > [!TIP]
 > Already read over this Updated/Revised version of [[How to Create an Effective Bug Report]]() and just looking for a Refresher on something Specific? Checkout the Hierarchy over to the Right >>>> which breaks this entire documents contents into Linkable Sections for you to digest and review.
 
----
-
 ### Example Search Terms might include:
 
 ```Time Frozen```/```Slow Time```/```Fast Time```
@@ -24,7 +22,7 @@ Already searched for a duplicate bug but didn't find one matching your own? Feel
 
 ---
 
-## Should I comment on someone else's Report or Create my own?
+## Commenting on another Bug Report
 
 If you find that someone else has already posted your bug or something similar, instead of creating an identical/duplicate issue or brushing it of as a 'Meh they've reported it no need for me to do anything' you could add your information/experience of the bug as a comment to the already existing Bug Report to further bump the issue's priority and help fix it.
 
@@ -33,8 +31,6 @@ If you find that someone else has already posted your bug or something similar, 
 ```Can Confirm, having the same issue as @Such&Such and I too have Decimals Displayed with Comma's not Dot points```
 
 Would suffice enough, even something as effortless as adding an Emoji signifying you would have Created an similar Report by giving a 'Thumbs Up' etc, on the OPs Report - Which then verifies to me, for example; 'Okay the bug doesn't happen on my system after many attempts, and now not only one person is claiming to have experienced this, so there ***could*** be a pattern as to why this specific bug may happen for some, but not others.' - Which allows me to fine tune my Diagnostics and Investigations on the Bug in question
-
----
 
 ### Example of a detailed comment on another Users Report could be something akin to:
 
@@ -48,8 +44,6 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 [Player.log] + [Player-prev.log] + [Scrapping_Simulator_Data.es3] = [BugReport.zip]
 ```
-
----
 
 > [!TIP]
 > If you do happen to find a similar Bug Report to what you would have created, providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to an [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug'), or potentially resolving the Missing Piece of the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') of the Bug, which could be the determining factor between a Bug that sits unfixed for Months and a Bug that can be fixed in a few Minutes.

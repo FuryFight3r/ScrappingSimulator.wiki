@@ -121,7 +121,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!TIP]
 > If you prefer not to provide in-depth Descriptions or Reproduction Steps, instead consider capturing a Video of the Bug using Annotations or Voice Over if you prefer describing the Bug you have encountered - or Screenshots if you sceptical of sharing a video.
 
-> ![!TIP]
+> [!TIP]
 > When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!IMPORTANT]

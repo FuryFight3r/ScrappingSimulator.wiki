@@ -8,7 +8,7 @@
 > Keep in mind that Exiting and NOT relaunching the game will keep Both Log Files intact as they were prior to exiting. Until your next Game Launch which will then Dispose of the Previous History of Logs (Player-prev.log) and replace that previous file with what use to be the Current (Player.log) one, and the New Current (Player.log) one will be a fresh clean slate ready for new Logs of your Current Launch.
 
 > [!TIP]
-> Only fully exit and Relaunch (As a Bug Fix attempt) as an absolute last resort and only do it once if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] may Contain the [[Root Bug]](), and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an [[End Result Bug]]().
+> Only fully exit and Relaunch (As a Bug Fix attempt) as an absolute last resort and only do it once if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] may Contain the [[Root Bug]](), and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an [[End Bug]]().
 
 > [!TIP]
 > To learn more about Root Bugs and End Result Bugs, Click Here

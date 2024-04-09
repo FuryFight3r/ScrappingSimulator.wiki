@@ -21,3 +21,10 @@
 >
 > If this is the case, your bug report should rely more so on a detailed Description and Reproduction Steps rather than the just the Player Logs themselves, as with these sort of rare Bugs where no errors are produced I wont be able to make _too_ much use of your Player Logs provided with your report, which would Involve me following your Reproduction Steps to a tee and getting the Same end result as you Describe in your report, doing this I can then create a Safety net that Catches this and actually produces an Error when it should if this were to happen ever again with this specific function/mechanic etc, along with this finding and patching the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that allows access to this breakage.
 
+In code this may show as something like:
+
+`if such&such is NOT NULL
+    then perform these actions as normal
+end`
+
+This small segment of code shows that said action will run when and ***ONLY*** when 'such&such' is not equal to NULL - however you may notice there is no exception to the fact.. What happens if 'such&such' IS NULL? Nothing... Literally nothing, no Log Print Outs, No Errors, No Visible Failures, only that what ever was suppose to happen if those parameters _were_ met, never Initialized - And as far as the Game/Code are concerned is everything is working perfectly, It's just sitting there waiting patiently for 'such&such' to not equal NULL which may never come.

@@ -149,13 +149,13 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!NOTE]
 > Here are some helpful examples of some Exaugurated Bug Reports, which may give you some ideas on how you might want to present your own Bug Report:
 >
-> [[Manual Bug Report Example_0]]()
+> [[Manual Bug Report Lacking Example]](https://github.com/FuryFight3r/ScrappingSimulator/issues/159)
 >
-> [[Manual Bug Report Example_1]]()
+> [[Manual Bug Report Example]](https://github.com/FuryFight3r/ScrappingSimulator/issues/160)
 >
-> [[In-Game Bug Report Example_0]]()
+> [[In-Game Bug Report - Lacking Example]](https://github.com/FuryFight3r/ScrappingSimulator/issues/161)
 >
-> [[In-Game Bug Report Example_1]]()
+> [[In-Game Bug Report Example]](https://github.com/FuryFight3r/ScrappingSimulator/issues/162)
 
 ## Ready to Report a Bug?
 

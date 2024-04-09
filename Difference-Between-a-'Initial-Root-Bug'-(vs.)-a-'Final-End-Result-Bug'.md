@@ -73,14 +73,14 @@
 > Don't get me wrong, I appreciate any attempt at helping me Improve Scrapping Simulator and there are some veteran users that I could never fault and have always provided on point reports, but as of late I am noticing a growing amount of lack lustre reports that just do not accurately describe what the player is ACTUALLY experiencing. More often than not Boasting a very brief description, no media, no Player Logs and no Reproduction Steps, which makes it incredibly difficult and time consuming, not only to Find a Bug given limited Information, but also to try get back in contact with the OP to provide more information which often results in radio silence, wasting my time and precious development time, I often see these reports as a sugar coated version of: 
 >
 >```Title: "Games Broke"```
-
+>
 >```Description: "Here's my problem, Fix it"```
-
+>
 >```Media: "No thanks, not wasting my time"```
-
+>
 >```Reproduction Steps: "You made the game.. you figure out how I got here."```
-
+>
 >```Player Logs: "Nope, couldn't be bothered"```
-
+>
 > Reports as such will simply have the 'Pending More Info' label attached to them and I will not look any further into them until more information can be provided to avoid me wasting any more time and further prolonging Scrapping Simulators Release.
 

@@ -147,36 +147,56 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!IMPORTANT]
 > ### What is a Root/Pathway Bug? 
 > A Root or Pathway Bug is an Initial Bug or a Sequence of Events that allow/create a pathway to an End Result Bug, but not to be Confused with an End/Final Result Bug, a Root/Pathway Bug is Often the Most important Error Log/Bug to Catch before it vanishes. As patching this Root Bug permanently removes all Possible Pathways to End Result Bug(s).
->
+
+> [!IMPORTANT]
 > ### What is an End/Final Result Bug? 
 > A End/Final Result Bug is typically referred this way due to such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, and could not have possibly came to existence otherwise, Which typically happens with Users that attempt their own remedies to their Game/Save in order to fix the initial issue.
->
+
+> [!NOTE]
 > As a complete Dream Word Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages and complications and mass confusion.
->
+
+> [!IMPORTANT]
 > ### Example of a Root Bug:
 > An example of a Root Bug could be that; ```while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input``` - This has now entered the territory/realm deemed as a 'Root Bug', or Pathway Bug as it is the Initial bug which has likely produced it's own unique Error. If no fix attempts are made, and nothing further is done by the user after this first initial Bug, If they were to check the Error Logs [F5] they would likely see only ONE Error stating something like; ```ERROR: Null reference exception - Scripts/ItemScript.cs - Small_Screw was Null```
->
+
+> [!NOTE]
 > - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again after that little remedy.
+
+> [!CAUTION]
+> The best advice I can give is, the Moment you Notice something break or any unintended action happen; STOP; Take a moment and relax, no need to start spamming buttons, or getting frustrated trying to fix something that likely can't be fixed by the End User - Take a moment and chill - Scrapping Simulator is suppose to be a relaxing game after all, Take a deep breath and try understand what has just happened to you and HOW it happened to you, which can greatly help you in creating a Thorough and Detailed Bug Report.
 >
+> ***BEFORE*** trying ***ANY*** self help remedy tricks of Re-Loading, Restarting Game, Trying this, Trying that etc, take a moment to Look at the Debug Logs [F5] and check to make sure you haven't just stumbled across the Holy Grail known as a Root Bug - If you have, Great Job! You should create a Bug Report that will allow me to Fix the Root Bug and Subsequently all following End/Final Bugs that came with it.
+>
+> After filing a Root Bug report, you can freely try your self help remedies without fear of Losing this precious Root Bug Error Log and becoming confused once a sea of random other unrelated Final Bug errors start coming in Due to the Initial Root Bug 
+>
+> If the Root Bug wasn't noticed initially then the wave of errors the generally follow a Root Bug can and will skew your theory on why the Bug Happened in the first place with this sea of random unrelated errors that generally follow a Root Bug occurrence - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug.
+
+
+
+> [!NOTE]
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.
->
+
+> [!IMPORTANT]
 > ### Example of a Final Result Bug: 
 > In this fake scenario after encountering the Root Bug, you return to Scrapping, Pickup the Screw driver and attempt to remove another Screw to find that now Nothing at all works, nothing can be interacted with and you cannot click or remove any Screws whatsoever, you also notice a Huge Sea of Spammed errors being produced by the Screw Driver stating that something is wrong with the Screw Driver. 
->
+
+> [!NOTE]
 > The spam of errors produced by the Screw Driver caused by the Faulty Screw earlier might be something along the lines of; ```ERROR: Null reference exception - Scripts/Tool_Scripts/Phillips_Head_Screwdriver_Script.cs - Tools Item Transform was Null```
 >
 > At this stage you may be thinking; ```Well a game restart should fix the issue, that usually fixes everything``` - You load back in to find nope, the Screw Driver is still broken. ```One more restart shouldn't hurt```, after a second restart doesn't fix the issue, you may think; ```well, its broken, I'll create a bug report```
->
+
+> [!IMPORTANT]
 >As explained above in the [[Difference Between Closing/Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#what-is-the-difference-between-closing--relaunching-the-game-vs-exiting-to-main-menu-and-reloading-my-save) now that the game has been restarted more than once, the first 'Root Bug' Error Log is now gone, and may never be able to be re-produced again without very specific Steps involved to reproduce it.
 >
->So when creating your bug report, your Report may be more directed in a fashion of;
+>So in this fake scenario creating a user bug report, the Report may be more directed in a fashion of;
 >```Screw driver is broken, I've tried everything to fix it, but nothing works, the screw driver wont let me take any screws off at all - The only error I saw in the Logs is a spam of: ERROR: Null reference exception - Scripts/Tool_Scripts/Phillips_Head_Screwdriver_Script.cs - Tools Item Transform was Null - No other errors were found within the logs so it HAS to be the Screw Driver that is broken```
 >
 > These types of reports often lead me to think: ```Hmm that's very odd, there is no reason the Screw Driver should just break like that for no reason - Nevertheless I'll test it on my end and see if the Screw Driver Works``` After testing vigorously, the Screw driver appears to work as expected, and no errors are produced on my end. After hours of testing and not being able to reproduce the error given the details in the Report - I then often comment on the report attempting to get to the Bottom of the Bug, Asking for the Full Log Files, More Descriptive, Reproduction Steps in order to get the same outcome and Just hope and pray the the Player can actually remember what the initial cause was and steps they took when initially discovering the FIRST Error, not just the End Result Error.
->
+
+> [!IMPORTANT]
 > This is how we end up with 'Band-Aid' patches where the End Result can be patched up with a bit of cheap sticky tape as that is the only error been provided/noticed and reported by the User facing the Problem, but the Root Bug is still at large and is still causing issues for potentially every User, and the Above Band-Aid Patch is constantly needed to be re-ran in code (munching your precious computing power) in order to Fix the repeating Root Bug that hasn't yet been discovered/found - Which in this fake scenario could have been avoided if the User hadn't tried self remedy techniques of Restarting the Game and Destroying the only evidence of the Root Bug that may have existed.
 >
-> Now with that being said, in this fake scenario, if that End Bug was patched and is the one and only Pathway/End Bug from from the Root Bug, now that a Band-Aid has been applied, this Error may never get noticed again, despite that 1x Screw attached to the PC still being Broken and causing the Screw Driver to become Bugged, now every time a Player clicks that Broken Screw, it may still produce an error in regards to; 'Hey i'm still broken, plz fix me', but the Patch code is detecting that the Screw Driver has become Bugged after the fact of this Random Undiscovered Root Bug and repairs the Screw Driver... Not the Broken Screw, and Following users may never notice that an issue had actually occurred as the Band-Aid Patch kept their game from breaking due to the End Bug popping into existence and the Patch catching/Fixing it
+> Now with that being said, in this fake scenario, if that End Bug was patched and is the one and only Pathway/End Bug from from the Root Bug, now that a Band-Aid has been applied, this Error may never get noticed again, despite that 1x Screw attached to the PC still being Broken and causing the Screw Driver to become Bugged, now every time a Player clicks that Broken Screw, it may still produce an error in regards to; 'Hey i'm still broken, plz fix me', but the Patch code is detecting that the Screw Driver has become Bugged after the fact of this Random Undiscovered Root Bug and repairs the Screw Driver... Not the Broken Screw, and Following users may never notice that an issue had actually occurred as the Band-Aid Patch kept their game from breaking due to the End Bug popping into existence and the Patch catching/Fixing it.
 
 ## Some helpful examples of Bug Reports
 

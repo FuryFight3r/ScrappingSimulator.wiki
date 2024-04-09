@@ -1,4 +1,4 @@
-[!TIP]
+> [!TIP]
 > The best advice I could give is, the _moment_ you notice something break or any unintended action happen; ***Stop***; Take a moment and try understand what has just happened and ***how*** it happened to you, which can greatly help you in creating a Thorough and Detailed Bug Report.
 
 > [!NOTE]

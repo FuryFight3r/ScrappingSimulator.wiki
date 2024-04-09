@@ -52,6 +52,7 @@
 > These types of reports often lead me to think: ```Hmm that's very odd, there is no reason the Screw Driver should just break like that for no reason - Nevertheless I'll test it on my end and see if the Screw Driver Works``` After testing vigorously, the Screw driver appears to work as expected, and no errors are produced on my end. After hours of testing and not being able to reproduce the error given the details in the Report - I then often comment on the report attempting to get to the Bottom of the Bug, Asking for the Full Log Files, More Descriptive, Reproduction Steps in order to get the same outcome and Just hope and pray the the Player can actually remember what the initial cause was and steps they took when initially discovering the FIRST Error, not just the End Result Error.
 
 > [!IMPORTANT]
+> ### Band-Aid Patches Explained
 > This is how we end up with 'Band-Aid' patches where the End Result can be patched up with a bit of cheap sticky tape as that is the only error been provided/noticed and reported by the User facing the Problem, but the Root Bug is still at large and is still causing issues for potentially every User, and the Above Band-Aid Patch is constantly needed to be re-ran in code (munching your precious computing power) in order to Fix the repeating Root Bug that hasn't yet been discovered/found - Which in this fake scenario could have been avoided if the User hadn't tried self remedy techniques of Restarting the Game and Destroying the only evidence of the Root Bug that may have existed.
 
 > [!IMPORTANT]

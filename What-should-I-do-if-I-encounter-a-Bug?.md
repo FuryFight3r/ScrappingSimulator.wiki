@@ -19,7 +19,9 @@
 >
 > This likely would be a spot in the Code where I have failed to put some form of Error Log Print out, if these parameters causing this failure weren't predicted or any Error Log attached to the Failure side of the Code.
 >
-> If this is the case, your bug report should rely more so on a detailed Description and Reproduction Steps rather than the just the Player Logs themselves, as with these sort of rare Bugs where no errors are produced I wont be able to make _too_ much use of your Player Logs provided with your report, which would Involve me following your Reproduction Steps to a tee and getting the Same end result as you Describe in your report, doing this I can then create a Safety net that Catches this and actually produces an Error when it should if this were to happen ever again with this specific function/mechanic etc, along with this finding and patching the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that allows access to this breakage.
+> If this is the case, your bug report should rely more so on a detailed Description and Reproduction Steps rather than the just the Player Logs themselves, as with these sort of rare Bugs where no errors are produced I wont be able to make _too_ much use of your Player Logs provided with your report, which would Involve me following your Reproduction Steps to a tee and getting the Same end result as you Describe in your report
+>
+>Doing this I can then create a Safety net that Catches this and actually produces an Error when it should if this were to ever happen again with this specific function/mechanic etc, along with this finding and patching the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that allows access to this breakage (In terms used below for clarity, finding out why 'such&such' was NULL in the first place when it should have never been NULL).
 
 > [!TIP]
 >In code this may show as something like:

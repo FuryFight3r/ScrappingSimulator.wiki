@@ -9,11 +9,11 @@
 > A End/Final Result Bug is typically referred this way due to such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, and could not have possibly came to existence otherwise, Which typically happens with Users that attempt their own remedies to their Game/Save in order to fix the initial issue.
 
 > [!NOTE]
-> As a complete Dream Word Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages and complications and mass confusion.
+> As a Dream World Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages, random errors, complications and confusion.
 
 > [!IMPORTANT]
 > ### Example of a Root Bug:
-> An example of a Root Bug could be that; ```while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input``` - This has now entered the territory/realm deemed as a 'Root Bug', or Pathway Bug as it is the Initial bug which has likely produced it's own unique Error. If no fix attempts are made, and nothing further is done by the user after this first initial Bug, If they were to check the Error Logs [F5] they would likely see only ONE Error stating something like; ```ERROR: Null reference exception - Scripts/ItemScript.cs - Small_Screw was Null```
+> An example of a Root Bug could be that; ```while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input``` - This has now entered the territory/realm deemed as a 'Root Bug', This is the Initial bug that has likely produced it's own unique Error. If no fix attempts are made, and nothing further is done by the user after this first initial Bug, If they were to check the Error Logs [F5] they would likely see only ONE Error stating something like; ```ERROR: Null reference exception - Scripts/ItemScript.cs - Small_Screw was Null```
 
 > [!NOTE]
 > - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again after that little remedy.

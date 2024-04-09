@@ -13,21 +13,12 @@
 
 > [!IMPORTANT]
 > ### Example of a Root Bug:
-> An example of a Root Bug could be that; ```while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input``` - This has now entered the territory/realm deemed as a 'Root Bug', This is the Initial bug that has likely produced it's own unique Error. If no fix attempts are made, and nothing further is done by the user after this first initial Bug, If they were to check the Error Logs [F5] they would likely see only ONE Error stating something like; ```ERROR: Null reference exception - Scripts/ItemScript.cs - Small_Screw was Null```
+> An example of a Root Bug could be that; ```while disassembling a PC, Tool equipped and clicking on a Screw Attached to a CD Drive, the Screw Driver Moves toward the Screw, but then Becomes frozen and doesn't react to any further input```
+> 
+> This has now entered the territory/realm deemed as a 'Root Bug', which has more than likely produced it's own unique Error. If nothing further is done by the user after this first initial Bug, If they were to check the Error Logs [F5] they would likely see an Error stating something like; ```ERROR: Null reference exception - Scripts/ItemScript.cs - Small_Screw Tool Position was Null```
 
 > [!NOTE]
-> - Your first thought as a player may be, "no matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like its all back to normal and working properly again after that little remedy.
-
-
-> [!CAUTION]
-> ### My Advice
-> The best advice I can give is, the moment you notice something break or any unintended action happen; STOP; Take a moment and relax, no need spam buttons, or get frustrated trying to fix something that likely can't be fixed by the End User - Take a moment and chill - Scrapping Simulator is suppose to be a relaxing game after all and I understand Bugs are Frustrating, Take a deep breath and try understand what has just happened to you and HOW it happened to you, which can greatly help you in creating a Thorough and Detailed Bug Report.
->
-> ***BEFORE*** trying ***ANY*** self help remedy tricks of Re-Loading, Restarting Game, Trying this, Trying that etc, take a moment to Look at the Debug Logs [F5] and check to make sure you haven't just stumbled across the Holy Grail known as a Root Bug - If you have, Great Job! You should create a Bug Report that will allow me to Fix the Root Bug and Subsequently all following End/Final Bugs that came with it.
->
-> After filling out a Bug report for your Discovered Root Bug, feel free try your self help remedies without fear of Losing track of, or forgetting how you went about achieving this precious Root Bug and becoming lost and confused once a sea of random other Final Bug errors start coming in - Keep in mind this can lead to further Issues and Complications with your Save File and Game Operation if you Continue to prod at a Root Bug.
->
-> If the Root Bug wasn't noticed initially then the wave of errors that generally follow a Root Bug can and has skewed players theory/thesis on why the Bug Happened in the first place - And as an end result often leads to inaccurate Bug Reports, or Bug Reports missing the Key Piece being the actual Root Bug - Which results in similar bug reports to my brief [Skewed Example](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Initial-Root-Bug'-(vs.)-a-'Final-End-Result-Bug'#example-of-a-bug-report-with-a-skewed-thesis-on-why-the-bug-happened-due-to-not-noticing-the-root-bug) Below.
+> - Your first thought as a player may be, "No matter I'll just simply Exit Disassembly Mode and Re-Enter to Fix the Issue" - Which at first glance may seem like everything is all back to normal and working properly again.
 
 > [!NOTE]
 > This is where we begin to enter the realm of End/Final Result Bugs/Errors, where now that the Root Bug error has already been, gone and done it's damage, never to be seen again, we will now begin to encounter Final/End Result Bugs/Errors.

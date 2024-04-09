@@ -8,7 +8,7 @@
 
 > [!CAUTION]
 > When first encountering a Bug I advise you should only attempt Self Help Remedies _after_ first checking for a [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') in the Logs [F5], as sometimes self help remedies can cause more problems than they solve.
-> This can skew the outcome of how you may portray your Bug Report, potentially leading you to base your Report off of an [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') rather than the Initial and far more important [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') as a result.
+> Self Help Remedies can skew the outcome of how you may portray your Bug Report, potentially leading you to base your Report off of an [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') rather than the Initial and far more important [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') as a result.
 
 > [!NOTE]
 > A rare occurrence, but an occurrence nonetheless may be that you encounter a Bug that produces no error at all, Some of the more obvious Bugs in this category may include, the Player becoming stuck on an obstacle, or an Item getting stuck on a roof for example.
@@ -20,7 +20,7 @@
 >
 > This likely would be a spot in the Code where I have failed to put some form of Error Log Print out, if these parameters causing this failure weren't predicted or any Error Log attached to the Failure side of the Code.
 >
-> If this is the case, your bug report should rely more so on a detailed Description and Reproduction Steps rather than the just the Player Logs themselves, as with these sort of rare Bugs where no errors are produced I wont be able to make _too_ much use of your Player Logs provided with your report, which would Involve me following your Reproduction Steps to a tee and getting the Same end result as you Describe in your report
+> If this is the case, your bug report should rely more so on a detailed Description and Reproduction Steps rather than the Player Logs, as with these sort of rare Bugs where no errors are produced I wont be able to make _too_ much use of your Player Logs provided with your report, which would Involve me following your Reproduction Steps to a tee and getting the Same end result as you Described in your report
 >
 >Doing this I can then create a Safety net that Catches this and actually produces an Error when it should if this were to ever happen again with this specific function/mechanic etc, along with this finding and patching the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that allows access to this breakage (In terms used below for clarity, finding out why 'such&such' was NULL in the first place when it should have never been NULL).
 

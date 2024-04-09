@@ -94,7 +94,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 [[Difference Between Closing & Relaunching vs. Returning to Menu and Reloading?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F) - Describes in detail the very small but important difference between Fully Exiting, or Just Returning to the Menu.
 
-[[Difference Between a 'Root Bug' (vs.) a 'End Result Bug'?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug')
+[[Difference Between a 'Root Bug' (vs.) a 'End Result Bug'?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') - Describes in Detail the Importance of 'Root bugs' and the Resulting 'End Bugs' that Follow.
 
 ---
 
@@ -124,7 +124,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!TIP]
 > It is always advised to provide as much information as possible when creating a Bug Report, much like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
 >
-> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the root Bug that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
+> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!TIP]
 > Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your current Game Launch Play Through
@@ -132,15 +132,15 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!TIP]
 > Player Logs (Player.log) are basically a history of what has happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
 >
-> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the 'Root Bug' or 'Root cause' of the bug has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
+> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
 
 > [!TIP]
-> Doing this and providing Logs with a Bug Report will leave myself, and likely yourself confused as to what the initial cause of the bug was, as all we have to go off now is ***only*** the end bug or in other words the end result of a series of events that led to this end bug.
+> Doing this and providing Logs with a Bug Report will leave myself, and likely yourself confused as to what the initial cause of the bug was, as all we have to go off now is ***only*** the [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') or in other words the end result of a series of events that led to this [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug').
 >
-> Even if this 'End Result' or 'Secondary Patch/Bug' is Fixed and Patched it still leaves the Pathway (Root Cause/Bug) to the bug vulnerable and now may leave certain players including yourself in a death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle, munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue.
+> Even if this [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') is Fixed and Patched it still leaves the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') vulnerable and now may leave certain players including yourself in a code death loop of; Fall into Bug, Fix Bug, Fall into Bug, Fix Bug, Fall into Bug etc in an Endless cycle - This is where we need to destroy that 'Fall into Bug' parts, as if that can be fixed, there is no need for Band-Aid Patches fixing subsequent Bugs that Follow a [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug'), munching into your Systems precious resources, or the need of a Command to repeatedly resolve the issue if this isn't handled automatically.
 
 >[!TIP]
->So please be mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is not going to make a difference. Doing this is only going to destroy crucial evidence that could have been used to fix the Bug unless you have a great memory and are more than willing explaining in ***Great Detail*** the Specific events that Lead up to the event of the Reported Bug.
+> So please be a little mindful about restarting your game excessively trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been used to fix the Bug.
 
 ## Some helpful examples of Bug Reports
 

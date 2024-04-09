@@ -54,7 +54,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 ---
 
 > [!TIP]
-> If you do happen to find a similar Bug Report to what you would have created, providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to an [End Bug](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-final-result-bug), or potentially resolving the Missing Piece of the [Root Cause](https://github.com/FuryFight3r/ScrappingSimulator/wiki/How-to-Create-an-effective-Bug-Report#example-of-a-root-bug) of the Bug, which could be the determining factor between a Bug that sits unfixed for Months and a Bug that can be fixed in a few Minutes.
+> If you do happen to find a similar Bug Report to what you would have created, providing your Logs alongside the OPs Logs can help tremendously, which can lead to finding alternate paths to an [[End Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug'), or potentially resolving the Missing Piece of the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') of the Bug, which could be the determining factor between a Bug that sits unfixed for Months and a Bug that can be fixed in a few Minutes.
 
 ---
 

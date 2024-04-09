@@ -116,7 +116,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 ### Providing Detailed Information within your Report
 
 > [!TIP]
-> It is always advised to provide as much information as possible when creating a Bug Report, much like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
+> It is always advised to provide as much information as possible when creating a Bug Report, a bit like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
 
 > [!TIP]
 > If you prefer not to provide in-depth Descriptions or Reproduction Steps, instead consider capturing a Video of the Bug using Annotations or Voice Over if you prefer, describing and showcasing the Bug you have encountered - or Screenshots if you are sceptical of sharing a video.

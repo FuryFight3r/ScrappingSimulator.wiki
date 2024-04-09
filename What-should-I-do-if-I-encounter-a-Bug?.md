@@ -14,8 +14,9 @@
 > A rare occurrence, but an occurrence nonetheless may be that you encounter a Bug that produces no error at all, Some of the more obvious Bugs in this category may include, the Player becoming stuck on an obstacle, or an Item getting stuck on a roof for example.
 >
 > This is more commonly associated to a function not yet existing within the Code to Remedy this Bug, also the Game itself and Unity's Error Logging cannot detect a bug of this nature and the game hasn't been able to detect that anything has actually gone wrong.
->
-> But on rare occasions if it's a Physical Game Breaking Bug, or a Failed System, or a Certain Mechanic not working properly or at all that hasn't produced any Error, this may be more akin to a Safety Net put in by me at an attempt to allow 1 Broken feature to fall, while allowing the rest of the game and all it's Features and Function (if they don't rely on this broken failed feature) to all continue operating correctly without fully crashing the game.
+
+> [!TIP]
+> On rare occasions if it's a Physical Game Breaking Bug, or a Failed System, or a Certain Mechanic not working properly or at all that hasn't produced any Error, this may be more akin to a Safety Net put in by me at an attempt to allow 1 Broken feature to fall, while allowing the rest of the game and all it's Features and Function (if they don't rely on this broken failed feature) to all continue operating correctly without fully crashing the game.
 >
 > This likely would be a spot in the Code where I have failed to put some form of Error Log Print out, if these parameters causing this failure weren't predicted or any Error Log attached to the Failure side of the Code.
 >

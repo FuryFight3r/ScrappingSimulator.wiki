@@ -6,7 +6,7 @@
 ---
 
 ```Add more objects like phones, fridges, radios etc.```
-* Items will be coming to the game incrementally for now, based on community engagement and want. Keep an eye out on our [Discord](https://discord.com/invite/Rw5qxNqfBT) for any polls that may be released in regards to what the next E-Waste object added should be and many other things.
+* Items will be coming to the game incrementally for now, based on community engagement and want. Keep an eye out on our [Discord](https://discord.com/invite/Rw5qxNqfBT) for any polls that may be released in regards to what the next E-Waste object added should be and many other things, once things with the game become more stable.
 
 ---
 

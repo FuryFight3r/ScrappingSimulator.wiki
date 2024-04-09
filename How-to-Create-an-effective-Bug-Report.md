@@ -125,11 +125,9 @@ issue; stating something about v0,36 could not be converted into a usable number
 > When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!IMPORTANT]
-> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your current Game Launch Play Through
+> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your game session including each and every error that was produced during that session, The 'Player.log' File contains the Last/Current Launches Log Output and the Player-prev.log contains your Previous Launches Output Logs.
 
 > [!TIP]
-> Player Logs (Player.log) are basically a history of what has happened since you launched the Game last, which Player-prev.log contains the previous launch's history.
->
 > Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
 
 > [!TIP]

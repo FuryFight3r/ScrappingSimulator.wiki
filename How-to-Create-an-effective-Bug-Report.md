@@ -97,7 +97,7 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!WARNING]
 > Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
 > 
-> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual Reports*** and ***Thorough In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual & In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
 
 > [!CAUTION]
 > Reports donned with the 'Pending More Info' Tag will not be looked into any further than a simple reproduction attempt on my end based of the limited information, if the issue doesn't arise on my system there is nothing further I can do without wasting precious time guessing, chasing Phantom Bugs, until either yourself or another user is able to provide some tangible evidence of the occurrence that can be used to Find, Patch and Fix the Issue at hand.

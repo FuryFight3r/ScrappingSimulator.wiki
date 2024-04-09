@@ -117,12 +117,14 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 > [!TIP]
 > It is always advised to provide as much information as possible when creating a Bug Report, much like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
->
-> If you prefer not to provide in-depth Descriptions or Reproduction Steps, instead consider capturing a Video of the Bug using Annotations or Voice Over if you prefer describing the Bug you have encountered - or Screenshots if you sceptical of sharing a video.
->
-> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to digest your Information and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!TIP]
+> If you prefer not to provide in-depth Descriptions or Reproduction Steps, instead consider capturing a Video of the Bug using Annotations or Voice Over if you prefer describing the Bug you have encountered - or Screenshots if you sceptical of sharing a video.
+
+> ![!TIP]
+> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
+
+> [!IMPORTANT]
 > Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your current Game Launch Play Through
 
 > [!TIP]

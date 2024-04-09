@@ -31,7 +31,7 @@
 ---
 
 ```Allow us to keep all Chips, Screws, PCBs and other Inner Components to Fix, Repair and Sell the fixed E-Waste items for more profit than Scrapping.```
-* I agree this would be a really nice touch, but in the sense of being an E-Waste Scrapper for the Sole Purpose of Recovering, Stockpiling & Selling Raw Materials was and remains my primary focus for the scope of Scrapping Simulator, going the above suggested route, would turn the game into more a 'Tech Repair Shop Simulator' game rather than the 'Scrapping Simulator' game I aim to accomplish, as 'Scrapping' as a whole In Scrapping Simulator would become completely useless if it were more profitable to Repair and Re-Sell the items.
+* I agree this would be a really nice touch, but in the sense of being an E-Waste Scrapper for the Sole Purpose of Recovering, Stockpiling & Selling Raw Materials was and remains my primary focus for the scope of Scrapping Simulator, going the above suggested route, would turn the game into more a 'Tech Repair Shop Simulator' game rather than the 'Scrapping Simulator' game I aim to accomplish, as 'Scrapping' as a whole In Scrapping Simulator would become completely useless if it were more profitable to Repair and Re-Sell the items, If I were to go this route, it would honestly be better to Throw Scrapping Sim in the bin and Start whole Fresh Project using the Items from Scrapping Sim. Maybe once Scrapping Simulator is done and finished I may take on a Tech Repair Shop Simulator Project who knows, but for now Scrapping Simulator will remain that.. Scrapping Simulator.
 
 ---
 

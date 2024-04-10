@@ -53,8 +53,8 @@
 > This is why Finding and Fixing the Root Bug is incredibly important as Fixing this one Singular Root Bug can close the door to many End Result Bugs, the Band-Aid can then finally be pulled off of all affected End Result Bugs, As the passageway to get to the End Result bug(s) was severed and can no longer be accessed.
 
 > [!NOTE]
-> ### Rant about Self Help Techniques - How it's a Nightmare to deal with the mess they create
-> - Bare in mind, sometimes Self Help Remedies aren't the best solution in the Case of Scrapping Simulator, they can at times open a can of worms that just digs you into a deeper hole and creates further Complications with your Save File or the Game's Behaviour - So please only attempt these after first checking for the Root Bug.
+> ### Rant about Self Help Techniques & How it's a Nightmare to deal with the mess they create
+> - Bare in mind, sometimes Self Help Remedies may not always be the best solution in the Case of Scrapping Simulator, they can at times open a can of worms that just digs you into a deeper hole and creates further Complications with your Save File or the Game's Behaviour - So please only attempt these after first checking for the Root Bug and creating a Bug Report for it if needed.
 > 
 > If this leaves you thinking 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[What should I do if I encounter a Bug?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) is my best advice.
 >
@@ -84,6 +84,7 @@
 
 # Different Bug Types Explained
 
+> [!IMPORTANT]
 > ### Global Bug
 > - A Global Bug is referred to as such due to is nature of being 'global'. Absolutely every single player that plays the game with an Active Global Bug will all experience that same single global bug/series of global bugs, should one arise.
 >

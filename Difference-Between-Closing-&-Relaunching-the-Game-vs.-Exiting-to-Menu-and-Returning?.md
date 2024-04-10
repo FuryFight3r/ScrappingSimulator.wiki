@@ -11,4 +11,4 @@
 > Only fully exit and Relaunch (As a Bug Fix attempt) as an absolute last resort and only do it once if you intend on creating an effective Bug Report. Be doubly sure to include your [Player-prev.log] along with your [Player.log] in this scenario if creating a Report, as the [Player-prev.log] may Contain the [[Root Bug]](), and the Current [Player.log] likely will NOT contain this Same Error Log as it had previously upon the first appearance of the bug, this error will be more akin to an [[End Bug]]().
 
 > [!TIP]
-> To learn more about Root Bugs and End Result Bugs, Click Here
+> To learn more about Root Bugs and End Result Bugs, [[Click Here]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug')

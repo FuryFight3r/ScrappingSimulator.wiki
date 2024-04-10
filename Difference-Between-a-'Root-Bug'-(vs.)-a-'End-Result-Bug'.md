@@ -44,6 +44,9 @@
 >
 > These types of reports often lead me to think: ```Well that's very odd, there should be no reason the Screw Driver just break like that for no reason - Nevertheless I'll test it on my end and see what happens``` - ```After testing vigorously, the Screw driver appears to work as expected, and no errors are produced on my end. After hours of testing and not being able to reproduce the error given the details in the Report``` - I then often comment on the report attempting to get to the Bottom of the Bug, Asking for the Log Files, Add to description/Reproduction Steps in order to get the same outcome and just pray the the Player can remember what the initial cause was and steps they took when initially discovering the FIRST Error, not just the End Result Bug.
 
+> [!TIP]
+> Here is an Image Reference if you are struggling to follow;
+![End Bug vs Root Bug](https://github.com/FuryFight3r/ScrappingSimulator/assets/44615800/af129e04-d963-46f1-800e-4e35291cbc06)
 ---
 
 > [!IMPORTANT]

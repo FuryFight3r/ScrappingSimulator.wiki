@@ -33,14 +33,16 @@
 > At this stage you may be thinking; ```Well a game restart should fix the issue, that usually fixes everything``` - You load back in to find nope, the Screw Driver is still broken. ```One more restart shouldn't hurt```, after a second restart doesn't fix the issue, you may think; ```well, its broken, I'll create a bug report```
 
 > [!IMPORTANT]
-> As explained in the [[Difference Between Closing/Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F) now that the game has been restarted more than once, the first 'Root Bug' Error Log is now gone, and may never be able to be re-produced again without very specific Steps involved to reproduce it.
+> As explained in the [[Difference Between Closing/Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F), now that the game has been restarted more than once, the first 'Root Bug' Error Log is now gone, and may never be able to be re-produced again without very specific Steps involved to reproduce it.
 
-### Example of a Bug Report with a skewed Thesis on why the Bug Happened due to not noticing the Root Bug
+### Example of a Bug Report with a skewed Description/Report on why the Bug Happened due to not noticing/forgetting about the Root Bug
 > [!IMPORTANT]
 >So in this fake scenario creating a user bug report, the Report may be more directed in a fashion of;
 >```Screw driver is broken, I've tried everything to fix it, but nothing works, the screw driver wont let me take any screws off at all - The only error I saw in the Logs is a spam of: ERROR: Null reference exception - Scripts/Tool_Scripts/Phillips_Head_Screwdriver_Script.cs - Tools Item Transform was Null - No other errors were found within the logs so it HAS to be the Screw Driver that is broken```
 >
-> These types of reports often lead me to think: ```Hmm that's very odd, there is no reason the Screw Driver should just break like that for no reason - Nevertheless I'll test it on my end and see if the Screw Driver Works``` After testing vigorously, the Screw driver appears to work as expected, and no errors are produced on my end. After hours of testing and not being able to reproduce the error given the details in the Report - I then often comment on the report attempting to get to the Bottom of the Bug, Asking for the Full Log Files, More Descriptive, Reproduction Steps in order to get the same outcome and Just hope and pray the the Player can actually remember what the initial cause was and steps they took when initially discovering the FIRST Error, not just the End Result Error.
+> These types of reports often lead me to think: ```Well that's very odd, there should be no reason the Screw Driver just break like that for no reason - Nevertheless I'll test it on my end and see what happens``` - ```After testing vigorously, the Screw driver appears to work as expected, and no errors are produced on my end. After hours of testing and not being able to reproduce the error given the details in the Report``` - I then often comment on the report attempting to get to the Bottom of the Bug, Asking for the Log Files, Add to description/Reproduction Steps in order to get the same outcome and just pray the the Player can remember what the initial cause was and steps they took when initially discovering the FIRST Error, not just the End Result Bug.
+
+---
 
 > [!IMPORTANT]
 > ### Band-Aid Patches Explained
@@ -52,8 +54,10 @@
 >[!IMPORTANT]
 > This is why Finding and Fixing the Root Bug is incredibly important as Fixing this one Singular Root Bug can close the door to many End Result Bugs, the Band-Aid can then finally be pulled off of all affected End Result Bugs, As the passageway to get to the End Result bug(s) was severed and can no longer be accessed.
 
+---
+
 > [!NOTE]
-> ### Rant about Self Help Techniques & How it's a Nightmare to deal with the mess they create
+> ### Rant about Self Help Techniques & How it can be a Nightmare to deal with the mess they create
 > - Bare in mind, sometimes Self Help Remedies may not always be the best solution in the Case of Scrapping Simulator, they can at times open a can of worms that just digs you into a deeper hole and creates further Complications with your Save File or the Game's Behaviour - So please only attempt these after first checking for the Root Bug and creating a Bug Report for it if needed.
 > 
 > If this leaves you thinking 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[What should I do if I encounter a Bug?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) is my best advice.

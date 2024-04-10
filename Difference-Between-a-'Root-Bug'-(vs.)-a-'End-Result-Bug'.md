@@ -8,6 +8,8 @@
 > ### What is an End/Final Result Bug? 
 > A End/Final Result Bug is typically referred this way due to such a Bug requires an Initial, Separate Bug in order to generate this Secondary Final Result Bug, and could not have possibly came to existence otherwise, Which more typically than not happens when Users attempt their own remedies to their Game/Save in order to fix a Root Bug.
 
+#  Example Scenario about Root and End Bugs
+
 > [!NOTE]
 > As a Dream World Scenario I am making up an Exaugurated example how Both Varying Root and End Result Bugs could play a Part in a Series of events leading to further breakages, random errors, complications and confusion.
 
@@ -35,7 +37,7 @@
 > [!IMPORTANT]
 > As explained in the [[Difference Between Closing/Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F), now that the game has been restarted more than once, the first 'Root Bug' Error Log is now gone, and may never be able to be re-produced again without very specific Steps involved to reproduce it.
 
-### Example of a Bug Report with a skewed Description/Report on why the Bug Happened due to not noticing/forgetting about the Root Bug
+## Example of a Bug Report with a skewed Description/Report on why the Bug Happened due to not noticing/forgetting about the Root Bug
 > [!IMPORTANT]
 >So in this fake scenario creating a user bug report, the Report may be more directed in a fashion of;
 >```Screw driver is broken, I've tried everything to fix it, but nothing works, the screw driver wont let me take any screws off at all - The only error I saw in the Logs is a spam of: ERROR: Null reference exception - Scripts/Tool_Scripts/Phillips_Head_Screwdriver_Script.cs - Tools Item Transform was Null - No other errors were found within the logs so it HAS to be the Screw Driver that is broken```
@@ -52,7 +54,7 @@
 > Now with that being said, in this fake scenario, if that End Bug was patched and is the one and only End Bug from the Root Bug, now that a Band-Aid has been applied, this Error may never get noticed again by Players, despite that 1x Screw attached to the PC still being Broken and still causing the Screw Driver to become Bugged, now every time a Player clicks that Broken Screw, it may still produce an error in regards to; 'Hey i'm still broken, plz fix me', but the Patch code is detecting that the Screw Driver has become Bugged after the fact of this Random Undiscovered Root Bug and repairs the Screw Driver... Not the Broken Screw, and Following users may never notice that an issue had actually ever even occurred as the Band-Aid Patch kept their game from breaking due to the End Bug popping into existence and the Patch catching/Fixing it.
 
 >[!IMPORTANT]
-> This is why Finding and Fixing the Root Bug is incredibly important as Fixing this one Singular Root Bug can close the door to many End Result Bugs, the Band-Aid can then finally be pulled off of all affected End Result Bugs, As the passageway to get to the End Result bug(s) was severed and can no longer be accessed.
+> This is why Finding and Fixing the Root Bug is most important of all as Fixing this one Singular Root Bug can close the door to many End Result Bugs, the Band-Aid can then finally be pulled off of all affected End Result Bugs, As the passageway to get to the End Result bug(s) was severed and can no longer be accessed.
 
 ---
 
@@ -62,9 +64,9 @@
 > 
 > If this leaves you thinking 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[What should I do if I encounter a Bug?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) is my best advice.
 >
-> Granted if this is a Global Bug that I can easily replicate it, given any brief description, or by simply just playing the game it will be fixed regardless, whenever I happen to stumble across on it. But please keep in mind that not always is a Bug so straight forward that I can just say 'Yep, no worries I'll have that fixed and uploaded in a silent hotfix patch within the hour or two'. 
+> Granted if any Bug is a Global Bug that I can easily replicate it, given any brief description, or by simply just playing the game it will be fixed regardless, whenever I happen to stumble across on it or figure out how to go about fixing it. But please keep in mind that not always is a Bug so straight forward that I can just say 'Yep, no worries I'll have that fixed and uploaded in a silent hotfix patch for you within the hour or two'. 
 >
-> More so recently a growing number of Bug Reports have been coming in that just aren't as Straight Forward or as Easy to replicate on every Machine, as on say, your Machine in your specific circumstances in the Game, you may very well have a completely different outcome than someone, say over the other side of the world for example, given potentially Different Languages, Varying Region Specifics, PC Differences, potentially Number Formatting Differences, etc, and without Logs, or a Detailed description I have no way of knowing what [[Bug Type]] this is.
+> More so recently a growing number of Bug Reports have been coming in with Bugs that just aren't as Straight Forward or as Easy to replicate on every Machine as on, say, your Machine in your specific circumstances in the Game, you may very well have a completely different outcome than someone, over the other side of the world for example, given potentially Different Languages, Varying Region Specifics, PC Differences, potentially Number Formatting Differences, etc, and without Logs, or a Detailed description I have no way of knowing what [[Bug Type]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained) this is.
 >
 > Some of you may (or may not) notice I try my absolute best to go above and beyond to ensure every player can play the game to the best of their ability, even accepting Players Save Files, individually Fixing each and every one and sending it back to them after either an Update breaks it or even Self Inflicted mistakes to ensure players can get back to scrapping without loss of progress ASAP.
 >

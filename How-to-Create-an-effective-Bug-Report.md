@@ -22,7 +22,7 @@ Already searched for a duplicate bug but didn't find one matching your own? Feel
 
 ---
 
-## What should I do if I encounter a Bug?
+## What should I do when I first encounter a Bug?
 
 [[Click Here]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) for more Info.
 
@@ -57,14 +57,8 @@ issue; stating something about v0,36 could not be converted into a usable number
 ---
 
 ## Should I report/flag another Users Issue Report if they are Lacking Information or Logs?  
-
-> [!IMPORTANT]
-> No, you shouldn't Report or Flag other Users issue if you feel they haven't provided tangible information, the 'Pending More Info' & 1 Week Closure Time should be suffice enough to minimise the growing amount of Reports that don't provide enough usable information for me to find and create a logical Fix
->
-> A week of waiting for a response I feel gives ample time for the OP to provide missing info, as well as Other Users that may be experiencing this same bug to fill in some blanks should they choose. While more importantly keeping me progressing forward with the game Content and Global Bugs..
-
 > [!CAUTION]
-> Unless the conveyed Text/Images/Videos are Inappropriate or if they breach GitHub's TOS in any form then please report these types of issues immediately so I can remove the offending User(s) and Post(s) from the platform promptly, Depending on the Severity, please try reach out to me (FuryFight3r) on Other Platforms if the offending Post(s) are not removed promptly and pose risk to the Community and others alike.
+> No, you should not report/flag any other Users Reports if they go against these Guidelines, as they are only that, Guidelines, not Strict rules, Unless the conveyed Text/Images/Videos are Inappropriate or if they breach GitHub's TOS in any form then please report these types of issues immediately so I can remove the offending User(s) and Post(s) from the platform promptly, please try reach out to me (FuryFight3r) on Other Platforms if the offending Post(s) are not removed promptly and pose risk to the Community and others alike.
 
 ---
 

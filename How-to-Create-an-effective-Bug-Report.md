@@ -86,21 +86,23 @@ issue; stating something about v0,36 could not be converted into a usable number
 
 [[Difference Between Closing & Relaunching vs. Returning to Menu and Reloading?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F) - Describes in detail the very small but important difference between Fully Exiting, or Just Returning to the Menu.
 
-[[Difference Between a 'Root Bug' (vs.) a 'End Result Bug'?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') - Describes in Detail the Importance of 'Root bugs' and the Resulting 'End Bugs' that Follow.
+[[Different 'Bug Types' Explained]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Different-Bug-Types-Explained) - Describes the Different Types of bugs you may or may never encounter.
+
+[[Difference Between a 'Root Bug' (vs.) a 'End Result Bug'?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') - Describes in Detail the Importance of 'Root bugs' and the Resulting 'End Bugs' that Follow when continuing to play after a Root Bug occurs.
 
 ---
 
 ## Posting your Bug Report
 
-### Closure of Report if Lacking Information
+### Potential Closure of Report if Missing Information
 
 > [!WARNING]
 > Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
 > 
-> This Closure of lacking Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual & In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
+> This Closure of such Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual & In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
 
 > [!CAUTION]
-> Reports donned with the 'Pending More Info' Tag will not be looked into any further than a simple reproduction attempt on my end based off of the limited information, if the issue doesn't arise on my system there is nothing further I can do without wasting precious time guessing, chasing Phantom Bugs, until either yourself or another user is able to provide some tangible information of the occurrence that can be used to Find, Patch and Fix the Issue.
+> Reports donned with the 'Pending More Info' Tag will not be looked into any further than a simple reproduction attempt on my end based off of the limited information, if the issue doesn't arise on my system there is nothing further I can do without wasting precious time guessing, chasing Phantom Bugs, until either yourself or another user is able to provide some more information of the occurrence that can be used to Find, Patch and Fix the Issue.
 >
 > The cause of receiving this Tag and potentially having your Report closed without a resolution is due to the Tags Obvious name. The report is Lacking Crucial Information, whether that be Log Files, Reproduction Steps and/or lack of an Attempt at the description. I will generally be pretty clear and straight forward about what is missing in a report with my Responding Comment to the report.
 > 
@@ -109,36 +111,33 @@ issue; stating something about v0,36 could not be converted into a usable number
 > [!WARNING]
 > If affected by Report Closure, don't fret, simply Editing your Issue (or adding it as a comment) and including the missing information and then Re-Opening the Issue at your convenience, this will bump it's priority again will put it back on track for being fixed asap, otherwise consider trying again with the ***In-Game Report [F8] Feature*** to help reduce the ability of lacking information as this system does half the work for you and also helps limit the need for back and forth communication if you prefer to just report the bug and get back to life
 > 
-> If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but probably best to just hold off on creating a bug report and wait until another player has the time/patience to Create a Bug Report Similar to yours. 
+> If for some reason you prefer not to provide Detailed Information or at a bare minimum the Logs; That's cool, but instead of using GitHub to post your report, consider creating a Comment on Steam in the Discussions, or on our [[Discord Server]](https://discord.gg/Rw5qxNqfBT). 
 >
-> Feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them, if you prefer not to take the time in creating your own, or Consider gathering Media which as the saying goes _**'It's worth a thousand words'**_.
+> Feel free to add confirmation comments to other Users Bugs reports if you too are experiencing them, or Consider gathering Media which as the saying goes _**'It's worth a thousand words'**_.
 
 ### Providing Detailed Information within your Report
 
 > [!TIP]
-> It is always advised to provide as much information as possible when creating a Bug Report, a bit like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
+> It is always advised to provide as much information as possible when creating a Bug Report, a bit like I've done here with this Guide on How to Create an Effective Report, but of course there's no need for these types extremes. Granted it may take you a few minutes longer making a Detailed report, or having to provide Logs, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
 
 > [!TIP]
-> If you prefer not to provide in-depth Descriptions or Reproduction Steps, instead consider capturing a Video of the Bug using Annotations or Voice Over if you prefer, describing and showcasing the Bug you have encountered - or Screenshots if you are sceptical of sharing a video.
-
-> [!TIP]
-> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
+> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and how said bug happen to you and find a solution to come up with a logical fix and patch The Bug, then not only to find and patch the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') that causes said issue, but also find the broken data in players save files and create a secondary patch that resolves players data affected by this issue which avoids them potentially needing to Delete their Progress and Start over again.
 
 > [!IMPORTANT]
 > Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your game session including each and every error that was produced during that session, The 'Player.log' File contains the Last Launches Log Output and the Player-prev.log contains your Previous Launches Output Logs - Only TWO Log files are Kept at a time meaning the .
 
 > [!TIP]
-> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game.
+> Now with that being said, if you've restarted the game a Hundred times trying to fix a problem, the initial bug or what has been deemed the [[Root Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-'Root-Bug'-(vs.)-a-'End-Result-Bug') has now been lost and blown away in the wind due to the Player.log and Player-prev.log Files being wiped and replaced after each launch of the Game as explained here; [[Difference Between Relaunching vs. Reloading]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-Closing-&-Relaunching-the-Game-vs.-Exiting-to-Menu-and-Returning%3F).
 
 >[!TIP]
-> Please be a little mindful about excessively restarting your game trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been able to be used to fix the Root Bug - Which can make fixing your Bug very difficult.
+> Please be a little mindful about excessively restarting your game trying to fix a problem, if Restarting didn't fix it the first time, the Second, third, fourth, fifth and so on is certainly not going to make a difference. Doing this will only destroy crucial evidence that could have been used to fix the Root Bug and may even potentially cause further unfixable damage to your Save File which only adds to the difficulty in finding and fixingthe Root Bug.
 
 ## How do I get my Log Files?
 
 > [!IMPORTANT]
 > The best way to save yourself time is by using the In-Game [F8] Bug Reporting feature, it does this for you at the Click of a Button! No need to go digging through User Files trying to figure out where they are.
 >
-> If you still prefer to use the 'Manual Reporting' over the In-Game [F8] Reporting, that's fine, but don't forget to upload your Log files!
+> If you still prefer to use the 'Manual Reporting' over the In-Game [F8] Reporting, that's fine, but please don't forget to upload your Log files!
 >
 > There is many options for finding your Player Log Files, if In-Game clicking the [Save File Directory] button in the 'Quick Links' part of the Pause Menu In-Game or 'Quick Links' UI on the Main Menu in a Similar spot to the In-Game Pause Menu one.
 >

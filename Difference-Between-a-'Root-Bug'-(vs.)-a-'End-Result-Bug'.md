@@ -65,19 +65,18 @@
 
 > [!IMPORTANT]
 >But please keep in mind that not always is a fixing Bug so straight forward that I can just say 'Yep, no worries I'll have that fixed and uploaded in a silent hotfix patch for you within the hour or two'. Sometimes? Maybe, but always? It's not possible unfortunately, especially with certain Bugs not being easily Reproducible or even not being Reproduceable at all ([[User/Save Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained) & [[Region/Language Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained)) for that matter, on my side. 
->
+
+> [!IMPORTANT]
 > ## Increasing Number of Unrepeatable Bugs appearing.
->
-> More so recently a growing number of Bug Reports have been coming in with Bugs that just aren't as Straight Forward or as Easy to replicate on every Machine, without Logs, or a Detailed description I have no way of knowing what [[Bug Type]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained) this could potentially be, or where I should even begin looking.
 >
 > Some of you may (or may not) notice I try my absolute best to go above and beyond to ensure every player can play the game to the best of their ability for over 3 years now, taking immediate action against any and all bug reports (if I can come up with a solution), even accepting Players Save Files, individually Fixing each and every one and sending it back to them after either an Update breaks it or even Self Inflicted mistakes to ensure players can get back to scrapping without loss of progress ASAP.
 >
 > In saying this, I am just one very inexperienced person, trying to fill a wide variety of Roles, and doing this all for the very first time properly in a wide public setting, No prior Expert Training, No experience, Young and dumb thinking I could make it in the world by chasing a dream. 
->It has been and still is incredibly challenging, so please, if you feel your report may be a little lack lustre, or notice that you haven't, or maybe forgot to provide Logs/Repro Steps etc, Please help me out a little bit by doing so, Help me in Helping You.
+>It has been and still is incredibly challenging, so please, if you feel your report may be a little lack lustre, or notice that you haven't, or maybe forgot to provide Logs/Repro Steps etc, Please help me out a little bit by doing so, in Short, Help me in Helping You.
 >
->I am further creating more Systems for making Bug Reports more Streamlined and easier for users by creating the [F8] In-Game Bug Reporting Feature, which Automatically Packs your **Save File** and **Player Logs** into a **Zip File** - Saving you previous time, in finding/packing them yourself when Creating Reports. you can then Simply just _Drag & Drop_ the _Auto Gen Zip File _ into your Bug Report with ease. 
+>I am creating and improving upon Systems for making Bug Reports more Streamlined and easier for users by creating the [F8] In-Game Bug Reporting Feature, which Automatically Packs your **Save File** and **Player Logs** into a **Zip File** - Saving you previous time when Creating Reports. you can then Simply just _Drag & Drop_ the _Auto Gen Zip File_ into your Bug Report with ease. 
 > 
-> More recently a growing number of reports and Bugs in General just aren't as Straight Forward or as Easily Reproducible, lately with a growing number of reports generally Boasting a brief description, no media, no Player Logs, no Reproduction Steps and no Save File make it incredibly difficult and time consuming, to not only Find a Bug given limited Information, but also to try get back in contact with the OP to provide more information/logs etc, which often results in radio silence, which can result in wasting my time and precious development time for Scrapping Sim, Which I know seems a bit far fetched but often to me these reports come across as a sugar coated, PC variant of: 
+> More recently a growing number of reports and Bugs in General just aren't as Straight Forward or as Easily Reproducible, lately with a growing number of reports Boasting a brief description, no media, no Player Logs, no Reproduction Steps and no Save File make it incredibly difficult and time consuming, to not only Find a Bug given limited Information, but also to try get back in contact with the OP to provide more information/logs etc, which often results in radio silence, which can result in wasting my time and precious development time for Scrapping Sim, Which I know seems a bit far fetched but often to me these reports come across as a sugar coated, PC variant of: 
 >
 >```Title: "Games Broke"```
 >

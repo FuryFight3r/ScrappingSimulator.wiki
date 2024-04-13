@@ -24,7 +24,7 @@ Already searched for a duplicate bug but didn't find one matching your own? Feel
 
 ## What should I do when I first encounter a Bug?
 
-[[Click Here]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) for more Info.
+[[Click Here]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) for more Info on my best advise for when you _first encounter_ a bug before trying any Self Help techniques of Restarting etc.
 
 ---
 

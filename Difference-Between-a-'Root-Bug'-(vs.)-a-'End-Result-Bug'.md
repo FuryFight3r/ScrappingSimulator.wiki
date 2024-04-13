@@ -61,10 +61,10 @@
 > 
 > If this leaves you thinking 'Well, if you don't want me to fix a bug myself, then what do I do when I encounter a Bug?' refer to [[What should I do if I encounter a Bug?]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/What-should-I-do-if-I-encounter-a-Bug%3F) is my best advice.
 >
-> If any Bug is a [[Global Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained) that I can easily replicate it, given any brief description, or by simply just playing the game it will be fixed regardless of a Bug Report, whenever I happen to stumble across on it or figure out how to go about fixing it.
+> If any Bug is a [[Global Bug]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Different-Bug-Types-Explained) that I can easily replicate it, given any brief description, or by simply just playing the game it will be fixed regardless of a Bug Report, whenever I happen to stumble across on it or figure out how to go about fixing it.
 
 > [!IMPORTANT]
->But please keep in mind that not always is a fixing Bug so straight forward that I can just say 'Yep, no worries I'll have that fixed and uploaded in a silent hotfix patch for you within the hour or two'. Sometimes? Maybe, but always? It's not possible unfortunately, especially with certain Bugs not being easily Reproducible or even not being Reproduceable at all ([[User/Save Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained) & [[Region/Language Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Difference-Between-a-%27Root-Bug%27-%28vs.%29-a-%27End-Result-Bug%27#different-bug-types-explained)) for that matter, on my side. 
+>But please keep in mind that not always is a fixing Bug so straight forward that I can just say 'Yep, no worries I'll have that fixed and uploaded in a silent hotfix patch for you within the hour or two'. Sometimes? Maybe, but always? It's not possible unfortunately, especially with certain Bugs not being easily Reproducible or even not being Reproduceable at all ([[User/Save Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Different-Bug-Types-Explained) & [[Region/Language Specific Bugs]](https://github.com/FuryFight3r/ScrappingSimulator/wiki/Different-Bug-Types-Explained)) for that matter, on my side. 
 
 > [!IMPORTANT]
 > ## Increasing Number of Unrepeatable Bugs appearing.

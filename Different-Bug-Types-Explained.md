@@ -1,8 +1,8 @@
-# Different 'Bug Types' Explained
+# Different Scrapping Simulator 'Bug Types' Explained
 
 > [!IMPORTANT]
 > ### Global Bug
-> - A Global Bug is referred to as such, due to is nature of being exactly that, 'Global'. If a Global Bug is active on Scrapping Simulator, absolutely every single player that plays the game will all experience that same single global bug/series of global bugs, or at least having the opportunity to trigger it. Global bugs are incredibly easy to track down, because any ol' Joe/Joan could stumble across it by accident, or even on purpose by simply just pressing 'Play' for example, Finding them is Incredibly easy... Fixing them? Ehhh sometimes not so straight forward - IE Prop Surfing, Jittery Carrying, Trolley Flips, Jank Chem Refining, do I need to go on? :P
+> - A Global Bug is referred to as such, due to is nature of being exactly that, 'Global'. If a Global Bug is active on Scrapping Simulator, absolutely every single player that plays the game will all experience that same single global bug/series of global bugs, or at least having the opportunity to trigger it. Global bugs are incredibly easy to track down, because any ol' Joe/Joan could stumble across it by accident, or even on purpose by simply just pressing 'Play' for example, Finding them is Incredibly easy... Fixing them? Ehhh sometimes not so straight forward - IE Prop Surfing, Jittery Carrying, Trolley Flips, Jank Chem Refining, etc as current examples.
 
 > [!IMPORTANT]
 > ### User/Save Specific Bug

@@ -48,34 +48,14 @@
 
 ## Describing the Command Panel - Which can fix some Known/Common Bugs
 
-> [!TIP]
-> Additionally, for other select Bug occurrences, you can try accessing the Commands panel via [F1] or Tilde [~/`] by Default In-Game, which offers solutions for some known/common bugs, with a List of available commands for you to enter within the UI.
-> 
-> Some Commands may now be redundant as patches have rolled out over the years of this Commands Panels existence and likely won't do anything unless you are affected by the entered commands linked bug in most cases.
-> 
-> Nothing bad 'should' happen from entering any and all available commands, though keep in mind this system has functions/commands that physically modify and attempt to correct Stored Data in your Save File and some Commands Modify Current Active Real-Time Game Data and honestly anything is possible in the world of Game Dev/Programming so use at your own risk, or at least make a back-up of your Save File before toying around with Bug Fix Commands as most commands are permanent and irreversible and are executed the very next frame after you click 'Enter Command' without warning, so make sure you are aware of the Commands Actions you are executing, before executing it.
-
----
-
 ## Posting your Bug Report
 
-### Potential Closure of Report if Missing Information
-
 > [!WARNING]
-> Reports donned with the tag ***'Pending More Info'*** will be ***closed*** after 1 week of last comment if the missing Steps/Info/Logs are not Provided or no response is received within the week, keep in mind 'Closed' is not the same as 'Deleted', being closed the OP and other users Signed into GitHub can add Comments, however only the OP can Edit & Re-Open issues and Admins of course.
+> If you do not wish to provide Log Files or Reproduction Steps etc, or just wish to post a one sentence report to bring awareness to a Bug, that's cool but please utilise either our [[Discord Server]](https://discord.gg/Rw5qxNqfBT) or the [[Scrapping Simulator Steam Discussion]](https://steamcommunity.com/app/1496640/discussions/) - To help keep GitHub's main utilization for File Uploads & Detailed Reports.
 > 
-> This Closure of such Reports is to help reduce clutter and the 'Fix my issue... K THX BYEEE' attitude on the Open Issue Board and keep a priority bias toward ***Well Described/Thorough Manual & In-Game [F8] Bug Reports***. In short, Help me in helping you, which helps keep development moving forward rather than being stuck on a mysterious phantom bug for an unknown amount of time.
-
-### Providing Detailed Information within your Report
-
-> [!TIP]
-> It is always advised to provide as much information as possible when creating a Bug Report, granted it may take you a few minutes longer making a Detailed report, or having to provide Logs, but keep in mind it could shave weeks or even months in some severe cases, off the time it takes to fix the problem and reduces the need for back and forth communication in order to get the full story of the bug and to get to the bottom of the cause.
-
-> [!TIP]
-> When addressing bug reports and fixing Bugs, providing me with a Detailed Report allows me to understand your situation and how said bug happened to you and find a solution to come up with a logical fix and patch the Bug.
-
-> [!IMPORTANT]
-> Player Logs are incredibly valuable to a Bug Report and provide a Basic run down of what has happened throughout your game session including each and every error that was produced during that session, The 'Player.log' File contains the Last Launches Log Output and the Player-prev.log contains your Previous Launches Output Logs.
+> Using Scrapping Simulator's GitHub Issue Reporting for Description only Reports with attempts to avoid the Required fields will result in Closure of the issue if the missing information cannot be provided - Which will help stop me waiting months for a response from OPs when I'm struggling to understand what it is they are actually experiencing and when I have no way of reproducing the described Bug on my version of the Game.
+>
+> Please understand that sometimes without Logs/Save Files it can be incredibly difficult if not impossible to find the issue you are facing - Saving a few minutes in the Bug Reporting process by not providing Logs, could potentially lead to a bug that takes months to finally get fixed.
 
 ## How do I get my Log Files?
 

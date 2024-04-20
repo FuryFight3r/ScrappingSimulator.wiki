@@ -46,8 +46,6 @@
 
 ---
 
-## Describing the Command Panel - Which can fix some Known/Common Bugs
-
 ## Posting your Bug Report
 
 > [!WARNING]

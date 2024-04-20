@@ -19,7 +19,7 @@
 ```Hardware Store wont Open```/```Shops wont open```/```Shops remain closed```, etc
 
 ---
-#Helpful Links/Tips
+# Helpful Links/Tips
 
 ## What should I do when I first encounter a Bug?
 

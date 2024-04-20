@@ -11,6 +11,7 @@
 > [!TIP]
 > Here is a very rough Image Reference, to help better explain the potential cascading effects of an Initial Root bug;
 ![End Bug vs Root Bug](https://github.com/FuryFight3r/ScrappingSimulator/assets/44615800/af129e04-d963-46f1-800e-4e35291cbc06)
+In this rough image ref example, the Root Bug was the Small Screw, which in this theoretical example created, a Couple of Warnings as other systems detect the Root Bug failure, and the End Bug started Spamming Errors after the Initial Root bug has thrown it's Single Error.
 ---
 
 > [!NOTE]

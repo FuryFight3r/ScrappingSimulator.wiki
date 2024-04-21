@@ -42,9 +42,13 @@ The Island itself I am hoping to achieve:
 * A Small City that resides near the ocean, which will be great potential for large amounts of and higher quality E-Waste and Contain all the Big Stores like the Pawn Shop, Hardware Store, Bank, Vehicle Dealer, etc.
 * Larger 'Pollution Related' Facilities such as the Scrap Yard and Waste Management Facility should reside somewhere outside the City.
 
-The expected update you would expect to see this change will be around the v0.50 update, which will transition the game from Alpha to Beta and begin it's final journey to 1.0 release.
+As a rough reference, think of games such as My Summer Car, Thief Simulator, Coin Game, etc, try not to compare the term 'Open World' with GTA, Cyberpunk, Arma II/III, you will be disappointed if you except this from Scrapping Simulator.
 
-It will be likely that prior Saves will have to be reset due to this enormous change and near impossibility to keep the current Player House Area both looking Identical and being in the exact same position to load saved objects into their saved positions - As the main Player House certainly needs a big overhaul and improvement, though it cannot really be done without interfering with Loading prior saved Object positions, which many Objects will likely Load in stuck in walls, floors, newly added decoration objects, under the ground, etc.
+You should expect to see this change to be around the v0.50 update, which will transition the game from Alpha to Beta and begin it's final journey to 1.0 release.
+
+It will be likely that Player Progress obtained within the pre-v0.5 Alpha Version will have to be reset due to this enormous change, as v0.5 will be a huge turn around for Scrapping Simulator, wiping all Band-aid patches and the thousands of lines of fix code that runs each time you Load your save to keep returning users files alive, will all be wiped and patched permanently if possible.
+
+Players loading in to v0.5 from a previous version will be given the opportunity to reset their Steam Achievements should they desire to embrace a full restart. 
 
 ## Other Objects to Scrap
 

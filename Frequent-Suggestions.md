@@ -21,7 +21,7 @@
 ---
 
 ```Expand the map and allow us to go over the River.```
-* With an Open World style Map planned for the future, there is little to no benefit in wasting precious time on expanding the current map, sure I will make improvements and optimizations, however dedicating a month or more to overhaul this map would just be a huge waste of time when the whole thing will be replaced with a bigger and better version in the end anyway.
+* With an Open World style Map planned (for reference think; My Summer Car, Thief Simulator, Coin Game, etc.. NOT GTA, Cyberpunk, Arma II/III) for the future, there is little to no benefit in wasting my limited time on expanding the current map, sure I will make general improvements and optimizations, however dedicating a few months or so to overhaul the current map would just be a waste of time when the whole thing will be replaced with a bigger and better version in the end anyway. The primary reason for this is this placeholder map will be the grounds for Finalizing Game Systems and Features that will be Transferred to the new Open Map.
 
 ---
 

@@ -33,7 +33,7 @@
 > I've specifically labelled hundreds if not thousands of different error logs throughout the countless scripts I've made for the game, at potential failure points of the code, with the whole point being to use these Error Logs to make Bug fixing take hours rather than weeks/months.
 >
 > Especially when 9-10 Bug reports are basically a 'report and ditch' style, where asking for any further info I am often ghosted and never hear from these players again until they encounter their next problem and the cycle repeats, being expected to magically have their issue solved next time they decide to visit the game again if ever.
-
+>
 > Most self respecting Games/Developers strongly advise everyone to provide Logs with bug reports, some even refuse to acknowledge your existence if you don't do so, either that or they have the Big Dollars to create a system that harvest's all this information automatically from Players PCs while they play, being stored on servers somewhere overseas.
 >
 > So please throw me a bone and help me out a little while I'm trying to help you by sending in your Logs with your Reports.

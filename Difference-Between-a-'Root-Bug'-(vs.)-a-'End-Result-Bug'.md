@@ -29,5 +29,7 @@
 
 > [!IMPORTANT]
 > It's important to know that assuming that you don't need to provide Logs Files for your specific Bug can be very frustrating for me to deal with.
-> I've specifically labelled hundreds if not thousands of different error logs throughout the countless scripts I've made for the game, at potential failure points of the code, with the whole point being to use these Error Logs to make Bug fixing take hours rather than weeks/months 
+>
+> I've specifically labelled hundreds if not thousands of different error logs throughout the countless scripts I've made for the game, at potential failure points of the code, with the whole point being to use these Error Logs to make Bug fixing take hours rather than weeks/months.
+>
 > Especially when 9-10 Bug reports are basically a 'report and ditch' style, where asking for any further info I am often ghosted and never hear from these players again until they encounter their next problem and the cycle repeats, being expected to magically have their issue solved next time they decide to visit the game again if ever
